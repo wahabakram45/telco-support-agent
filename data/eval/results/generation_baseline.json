@@ -1,5 +1,5 @@
 {
-  "created": "2026-11-26T15:56:06",
+  "created": "2026-12-24T14:58:06",
   "label": "baseline",
   "config": {
     "llm_model": "gpt-5.4-nano",
@@ -7,21 +7,21 @@
     "system_prompt_sha": "f67473272095",
     "golden_sha": "8ab809aee610",
     "judge_model": "gpt-5.4-nano",
-    "judge_prompt_sha": "bb107c7d84b4"
+    "judge_prompt_sha": "49e05e0cce2d"
   },
   "summary": {
     "n": 80.0,
-    "correctness": 0.8493150684931506,
-    "correct_rate": 0.7808219178082192,
-    "partial_rate": 0.136986301369863,
+    "correctness": 0.8835616438356164,
+    "correct_rate": 0.8493150684931506,
+    "partial_rate": 0.0684931506849315,
     "incorrect_rate": 0.0821917808219178,
     "refusal_accuracy": 1.0,
     "over_refusal": 0.0547945205479452,
-    "faithfulness": 0.9130434782608695,
+    "faithfulness": 0.8985507246376812,
     "checks_ok": 1.0,
     "citation_relevance": 0.9855072463768116,
     "cost_per_1k_usd": 0.2889675,
-    "judge_cost_usd": 0.03163765,
+    "judge_cost_usd": 0.03485865,
     "latency_p50_s": 2.4285,
     "latency_p95_s": 6.63495
   },
@@ -43,17 +43,17 @@
     },
     "multi_doc": {
       "n": 6.0,
-      "score": 0.5833333333333334,
+      "score": 0.5,
       "faithful": 0.8
     },
     "multilingual": {
       "n": 3.0,
-      "score": 0.5,
+      "score": 0.6666666666666666,
       "faithful": 1.0
     },
     "near_duplicate": {
       "n": 4.0,
-      "score": 0.625,
+      "score": 1.0,
       "faithful": 1.0
     },
     "out_of_scope": {
@@ -63,8 +63,8 @@
     },
     "paraphrase": {
       "n": 17.0,
-      "score": 0.7941176470588235,
-      "faithful": 0.9333333333333333
+      "score": 0.8529411764705882,
+      "faithful": 0.8666666666666667
     },
     "price_history": {
       "n": 3.0,
@@ -84,12 +84,12 @@
     "superseded_policy": {
       "n": 3.0,
       "score": 1.0,
-      "faithful": 1.0
+      "faithful": 0.6666666666666666
     },
     "unlimited_fair_usage": {
       "n": 5.0,
       "score": 0.9,
-      "faithful": 0.6
+      "faithful": 0.8
     }
   },
   "items": [
@@ -122,7 +122,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00034965
+      "judge_cost_usd": 0.00039240000000000005
     },
     {
       "id": "h-002",
@@ -148,11 +148,11 @@
       "latency_s": 6.653,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the cost to call Pakistan as 0.8 AED per minute, which matches the reference. It omits the mention of an International Saver add-on, but that is not required to answer the question.",
+      "reasoning": "The answer states that calls to Pakistan cost 0.8 AED per minute, which matches the reference. It omits the mention of an International Saver add-on, but that detail is not required to answer the question.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00034205
+      "judge_cost_usd": 0.00038104999999999997
     },
     {
       "id": "h-003",
@@ -178,11 +178,11 @@
       "latency_s": 6.562,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that number porting to TelcoX takes up to 3 working days and is free. The answer correctly mentions the up-to-3-working-days timeframe and adds KSA context, but it omits the “free” detail. Since the question asks only “How long,” the missing free information is not required to answer the question. The key fact (up to 3 working days) matches the reference.",
+      "reasoning": "The reference states that porting usually takes up to 3 working days and is free. The answer correctly states the “up to 3 working days” part and adds KSA context, but it omits the “free” detail. Since the question asks only how long it takes, the missing “free” is not required.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00041200000000000004
+      "judge_cost_usd": 0.00042725
     },
     {
       "id": "h-004",
@@ -208,11 +208,11 @@
       "latency_s": 6.561,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says to dial 900 from a TelcoX line for customer support, and that chat is available 24/7. The answer correctly provides the 900 number for TelcoX line calls and adds an extra alternative number for other phones. It does not mention the 24/7 chat detail, but the key requested fact (the customer support number) is correct and matches the reference.",
+      "reasoning": "The reference states that customer support can be reached by dialing 900 from a TelcoX line. The answer correctly includes this same number and also adds an extra alternative number for calls from another phone, which is not contradicted by the reference. The key requested fact (the support number) matches exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004882
+      "judge_cost_usd": 0.0005509499999999999
     },
     {
       "id": "h-005",
@@ -238,11 +238,11 @@
       "latency_s": 6.677,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the add-on costs 30 SAR, includes 100 international minutes, is valid for 30 days, and applies to calls to India, Pakistan, Bangladesh, the Philippines, and Egypt. These match the reference exactly.",
+      "reasoning": "The answer states the add-on costs 30 SAR, includes 100 international minutes, is valid for 30 days, and covers calls to India, Pakistan, Bangladesh, the Philippines, and Egypt. These match the reference facts exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00047430000000000004
+      "judge_cost_usd": 0.00049205
     },
     {
       "id": "h-006",
@@ -270,11 +270,11 @@
       "latency_s": 6.729,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that there is no extra charge for using 5G, provided the customer’s plan includes 5G and the device supports it. This matches the reference exactly in key facts.",
+      "reasoning": "The answer states that there is no extra charge for using 5G, provided the plan includes 5G and the device supports it. This matches the reference exactly in key facts.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00040669999999999997
+      "judge_cost_usd": 0.0004432
     },
     {
       "id": "h-007",
@@ -305,7 +305,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038195
+      "judge_cost_usd": 0.00040595000000000003
     },
     {
       "id": "h-008",
@@ -332,11 +332,11 @@
       "latency_s": 6.599,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states a maximum of 5 lines per Emirates ID. The answer matches this exactly and adds no conflicting information.",
+      "reasoning": "The answer states that a maximum of 5 lines can be registered to one Emirates ID, which matches the reference exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00034445000000000005
+      "judge_cost_usd": 0.00039095000000000004
     },
     {
       "id": "h-009",
@@ -362,11 +362,11 @@
       "latency_s": 2.213,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that once the refund is approved, it is processed within 14 working days, which matches the reference exactly.",
+      "reasoning": "The reference states that approved refunds are processed within 14 working days. The answer repeats the same timeframe and condition (after approval), matching the key fact exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00033529999999999996
+      "judge_cost_usd": 0.00038305
     },
     {
       "id": "h-010",
@@ -394,11 +394,11 @@
       "latency_s": 2.469,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that a physical SIM replacement is free once every 12 months, then costs 25 SAR, and that a valid ID is required—matching the reference. It also adds correct extra guidance about blocking the SIM via the app or calling 900, which does not contradict the reference.",
+      "reasoning": "The answer states that a physical SIM replacement for a lost SIM is free once every 12 months, then costs 25 SAR, and that a valid ID is required—matching the reference. It also adds blocking instructions, which are extra but not contradictory.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00047224999999999996
+      "judge_cost_usd": 0.0004975
     },
     {
       "id": "h-011",
@@ -456,13 +456,13 @@
       "checks_ok": true,
       "cost_usd": 0.00031995,
       "latency_s": 2.56,
-      "verdict": "partial",
+      "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly states that parental controls are available and can block adult/inappropriate content on mobile data, and it includes the key limitation that it does not apply on Wi‑Fi. It also adds setup details (TelcoX app and 4‑digit PIN) that are consistent with the reference’s intent. The reference also mentions that parental controls are free; the answer does not explicitly say “free,” but it does not contradict it. Since the core actionable facts match, this is at most a minor omission.",
+      "reasoning": "The answer correctly states that parental controls can block adult/inappropriate content and that this works on mobile data but not on Wi‑Fi. It also adds setup details (TelcoX app and 4-digit PIN), which are not contradicted by the reference and are not required by the question. The key facts match the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0006104000000000001
+      "judge_cost_usd": 0.0006156499999999999
     },
     {
       "id": "h-013",
@@ -493,7 +493,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0003667
+      "judge_cost_usd": 0.0004057
     },
     {
       "id": "h-014",
@@ -521,11 +521,11 @@
       "latency_s": 2.569,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly states that tethering is allowed on all plans and that on unlimited plans it is capped at 20 GB per billing cycle. It also adds an extra note about fair usage, which is consistent with the reference’s intent and does not contradict any key fact.",
+      "reasoning": "The answer correctly states that tethering (sharing phone internet with a laptop) is allowed on all plans. It also includes the key limitation from the reference: on unlimited plans, tethering is capped at 20 GB per billing cycle. The added note about fair usage is consistent with the reference’s intent and does not contradict it.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004711
+      "judge_cost_usd": 0.00050885
     },
     {
       "id": "h-015",
@@ -552,11 +552,11 @@
       "latency_s": 2.715,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that if the bill is unpaid 40 days after the bill date, outgoing services are suspended. The answer correctly includes this key fact. It also adds extra details (payment due within 20 days and a 30 AED late fee) that are not contradicted by the reference, so they don’t make it incorrect.",
+      "reasoning": "The reference states that if the bill is unpaid 40 days after the bill date, outgoing services are suspended. The answer correctly includes this 40-day suspension detail. It also adds extra information about a 20-day payment due window and a 30 AED late fee, which is not contradicted by the reference and is not required by the question.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00047445
+      "judge_cost_usd": 0.0005322
     },
     {
       "id": "h-016",
@@ -583,11 +583,11 @@
       "latency_s": 2.59,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly explains that once the bundle data is exhausted, mobile data stops until renewal unless Data Overage is enabled. It also adds the extra detail about overage pricing (4 AED per 100 MB), which is consistent with the reference’s condition and does not contradict it.",
+      "reasoning": "The reference says that when bundle data runs out, mobile data stops until renewal unless Data Overage is enabled. The answer matches this core explanation and adds an extra detail about UAE and the overage cost (4 AED per 100 MB), which is not required by the question and does not contradict the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00046075
+      "judge_cost_usd": 0.00050225
     },
     {
       "id": "h-020",
@@ -612,16 +612,13 @@
       "checks_ok": true,
       "cost_usd": 0.0003377,
       "latency_s": 2.501,
-      "verdict": "partial",
+      "verdict": "incorrect",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference compares two options: Travel Europe (119 SAR/14 days/8 GB incl. Turkey) versus pay-as-you-go at 60 SAR per 100 MB. The answer correctly mentions Travel Europe with the same price and data allowance, but it does not address the pay-as-you-go cost and instead introduces a GCC Day Pass (25 SAR for 1 GB/24h) that is not part of the reference. Since the question asks for the cheapest way and the reference’s key comparison includes pay-as-you-go, the answer is incomplete relative to the reference.",
-      "faithful": false,
-      "unsupported_claims": [
-        "Turkey is a GCC country.",
-        "Travel Europe add-on includes 8 GB for Turkey (if interpreted as specifically 8 GB for Turkey rather than 8 GB total across listed countries)."
-      ],
+      "reasoning": "The reference says the cheapest option is either Travel Europe (119 SAR/14 days, 8 GB incl. Turkey) or pay-as-you-go at 60 SAR per 100 MB. The answer instead recommends a GCC Day Pass for Turkey at 25 SAR for 1 GB, which is not mentioned in the reference and therefore contradicts the reference’s identification of the cheapest way. It also omits the pay-as-you-go rate from the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0006470499999999999
+      "judge_cost_usd": 0.00056855
     },
     {
       "id": "h-021",
@@ -680,11 +677,11 @@
       "latency_s": 2.621,
       "verdict": "partial",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly states the two required pricing options for GCC roaming data: GCC Day Pass at 25 SAR for 1 GB (and implies validity) and pay-as-you-go at 30 SAR per 100 MB. However, it omits the key instruction from the reference to turn on data roaming (via app or *123#).",
+      "reasoning": "The answer correctly states the two required options for using data in Bahrain: GCC Day Pass at 25 SAR for 1 GB (and it adds the 24-hour validity, which is consistent with the reference) and pay-as-you-go roaming at 30 SAR per 100 MB. It also correctly implies that data roaming must be enabled, though it doesn’t explicitly mention turning it on via app or *123#. However, the key facts asked—what to do and what it costs—are covered with the correct pricing/options.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004818
+      "judge_cost_usd": 0.0006583
     },
     {
       "id": "h-030",
@@ -708,13 +705,13 @@
       "checks_ok": true,
       "cost_usd": 0.00026235,
       "latency_s": 2.34,
-      "verdict": "partial",
+      "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that Flex Smart (KSA) includes 12 GB for 55 SAR every 28 days. The answer only mentions 12 GB of local data and omits the price (55 SAR) and validity period (28 days). This is missing key details needed to fully answer the question as given by the reference.",
+      "reasoning": "The question asks how much data Flex Smart provides. The reference states it includes 12 GB. The answer says Flex Smart includes 12 GB of local data, which matches the key fact (12 GB). It omits the price and validity period, but those are not required to answer the question.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00040850000000000006
+      "judge_cost_usd": 0.00043750000000000006
     },
     {
       "id": "h-031",
@@ -740,11 +737,11 @@
       "latency_s": 2.464,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that Flex Smart Plus costs 75.00 AED every 28 days, which matches the reference exactly in both amount and billing period.",
+      "reasoning": "The question asks for the price of Flex Smart Plus. The reference states it is 75 AED every 28 days. The provided answer matches exactly: 75.00 AED every 28 days (and specifies UAE, which is consistent with the plan context).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038480000000000003
+      "judge_cost_usd": 0.00045005
     },
     {
       "id": "h-032",
@@ -771,11 +768,11 @@
       "latency_s": 2.511,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly states the key differences in price, data allowance, and validity: Flex Smart is 55 SAR for 12 GB every 28 days, and Flex Smart Plus is 69 SAR for 20 GB every 28 days. It also adds additional included minutes/SMS and mentions 5G, which are extra details and do not contradict the reference.",
+      "reasoning": "The reference states the key differences: Flex Smart is 55 SAR for 12 GB (28 days) and Flex Smart Plus is 69 SAR for 20 GB (28 days). The answer matches these prices, data amounts, and 28-day validity. It also adds extra details (minutes/SMS and 5G inclusion) that are not contradicted by the reference, so they don’t affect correctness.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00051395
+      "judge_cost_usd": 0.00061045
     },
     {
       "id": "h-033",
@@ -801,13 +798,13 @@
       "checks_ok": true,
       "cost_usd": 0.0003242,
       "latency_s": 2.493,
-      "verdict": "incorrect",
+      "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says Flex Start has 5 GB, so it is not enough for ~10 GB/month, and recommends Flex Smart (12 GB, 55 SAR). The answer correctly states Flex Start includes 5 GB and that 10 GB/month exceeds it, but it incorrectly concludes “Yes—Flex Start” is enough. It also mentions Flex Smart (12 GB) as an alternative, which aligns with the reference, though it omits the exact price (55 SAR). The key contradiction is the main conclusion about whether Flex Start is sufficient.",
+      "reasoning": "The reference says Flex Start is not enough because it has 5 GB, and that Flex Smart (12 GB, 55 SAR) would cover ~10 GB/month. The answer correctly states Flex Start includes 5 GB and that 10 GB/month would be above the included allowance, so Flex Start is not enough. It also suggests Flex Smart as a higher-data option, though it omits the exact 12 GB/55 SAR detail. The key facts needed to answer the question (Flex Start not enough for ~10 GB/month; a higher plan like Flex Smart would be needed) are consistent with the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00069815
+      "judge_cost_usd": 0.0007384
     },
     {
       "id": "h-040",
@@ -837,7 +834,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038525
+      "judge_cost_usd": 0.000423
     },
     {
       "id": "h-041",
@@ -863,11 +860,11 @@
       "latency_s": 2.227,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that Max Premium costs 250 SAR every 30 days. The answer matches this exactly (250.00 SAR every 30 days) and correctly identifies the plan as Max Premium (KSA).",
+      "reasoning": "The question asks for the monthly cost of Max Premium. The reference states it costs 250 SAR every 30 days. The provided answer matches this exactly (250.00 SAR every 30 days) and specifies KSA, which does not contradict the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00040645000000000004
+      "judge_cost_usd": 0.00045670000000000004
     },
     {
       "id": "h-042",
@@ -897,7 +894,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00032570000000000006
+      "judge_cost_usd": 0.00036470000000000003
     },
     {
       "id": "h-043",
@@ -924,11 +921,11 @@
       "latency_s": 2.406,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that data roaming is cut off when roaming charges reach 500 SAR in a billing cycle unless the customer opts out in the app. The answer matches this key threshold (500 SAR), the billing cycle condition, and the opt-out via the app. The extra detail about adjusting limit settings before roaming works again is not contradicted by the reference.",
+      "reasoning": "The reference states that data roaming is cut off when roaming charges reach 500 SAR in a billing cycle unless the customer opts out in the app. The answer matches this key threshold (500 SAR), the billing cycle condition, and the opt-out via the app (though it names TelcoX app). The extra note about needing to adjust settings before roaming works again is not contradicted by the reference and is not required by the question.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00049425
+      "judge_cost_usd": 0.0005595
     },
     {
       "id": "h-050",
@@ -954,11 +951,11 @@
       "latency_s": 2.106,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says Flex Smart is 55 SAR every 28 days (12 GB). The provided answer states it is 55.00 SAR every 28 days, matching the key price and cycle. It omits the 12 GB detail, but that is not required to answer the question about cost.",
+      "reasoning": "The question asks the current price of Flex Smart. The reference says it is 55 SAR every 28 days. The answer states Flex Smart is 55.00 SAR every 28 days, matching the reference exactly. It also aligns with the KSA context; no conflicting details are given.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004379000000000001
+      "judge_cost_usd": 0.0004719
     },
     {
       "id": "h-051",
@@ -984,11 +981,11 @@
       "latency_s": 2.15,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states the current price of Max Advanced is 150 SAR every 30 days. The answer matches both the amount (150 SAR) and the billing period (every 30 days).",
+      "reasoning": "The reference states the current price of Max Advanced is 150 SAR every 30 days. The answer matches this exactly (150.00 SAR every 30 days) and specifies KSA, which is consistent with the plan context.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00040750000000000004
+      "judge_cost_usd": 0.00045525000000000003
     },
     {
       "id": "h-052",
@@ -1014,11 +1011,11 @@
       "latency_s": 2.285,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that DataGo 60 is 99 AED every 30 days for 60 GB. The answer matches the price (99.00 AED) and the billing period (every 30 days) and correctly identifies it as DataGo 60 in UAE. It omits the 60 GB detail, but the key requested fact (how much it costs) is correct.",
+      "reasoning": "The question asks how much DataGo 60 is. The reference states it is 99 AED every 30 days for 60 GB. The answer correctly gives the price as 99.00 AED every 30 days for DataGo 60 in UAE. It omits the “60 GB” detail, but the key asked fact (cost) matches exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004355
+      "judge_cost_usd": 0.00046950000000000003
     },
     {
       "id": "h-060",
@@ -1048,11 +1045,11 @@
       "latency_s": 2.554,
       "verdict": "partial",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that Flex Unlimited provides full speed up to 150 GB per cycle, then drops to 1 Mbps until renewal. The provided answer correctly explains that it is not truly unlimited and that full speed is limited per billing cycle with speed reduction afterward. However, it does not include the specific 150 GB threshold or the exact post-threshold speed of 1 Mbps, and it adds an extra tethering cap (20 GB) that is not present in the reference. Because the key required facts (150 GB and 1 Mbps) are missing, the answer is only partially aligned with the reference.",
+      "reasoning": "The reference states that Flex Unlimited is full speed up to 150 GB per cycle, then reduced to 1 Mbps until renewal. The answer correctly explains that it is only effectively unlimited with a fair usage threshold and then throttling. However, it does not specify the 150 GB threshold or the 1 Mbps speed reduction, and it adds an extra tethering cap of 20 GB that is not present in the reference. Since the key required facts (150 GB and 1 Mbps) are missing, the answer is not fully aligned with what the question needs.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005604499999999999
+      "judge_cost_usd": 0.0006682
     },
     {
       "id": "h-061",
@@ -1080,14 +1077,13 @@
       "latency_s": 2.459,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that after the 500 GB fair usage threshold, speed drops to 1 Mbps until the plan renews. The answer matches this key fact and adds an extra detail about possible video streaming limits to 480p, which does not contradict the reference.",
+      "reasoning": "The reference states that after the 500 GB fair usage threshold, speed drops to 1 Mbps until the plan renews. The answer matches this key fact and adds that the threshold resets at renewal (consistent with the reference’s renewal point). The additional note about video streaming being limited to 480p is extra and not contradicted by the reference. No key required detail is missing.",
       "faithful": false,
       "unsupported_claims": [
-        "The fair usage threshold behavior (1 Mbps reduction until renewal and threshold reset) applies specifically to the “Max Elite” plan.",
-        "The 480p video streaming limitation applies specifically to the “Max Elite” plan."
+        "The fair usage threshold behavior (speed reduced to 1 Mbps until renewal, and threshold resets at renewal) applies specifically to the “Max Elite” plan."
       ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005893000000000001
+      "judge_cost_usd": 0.00070705
     },
     {
       "id": "h-062",
@@ -1115,13 +1111,11 @@
       "latency_s": 2.43,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that tethering/mobile hotspot is allowed on Max Premium and that on unlimited plans it is capped at 20 GB per billing cycle and counts toward the threshold. This matches the reference information about the 20 GB cap and counting toward the limit. No contradictions found.",
-      "faithful": false,
-      "unsupported_claims": [
-        "The statement that tethering is allowed on all plans, including Max Premium (KSA). S4 says tethering is allowed on all plans, but S3 does not explicitly mention tethering for Max Premium."
-      ],
+      "reasoning": "The reference says tethering on unlimited plans is capped at 20 GB per cycle and counts toward the threshold, and the answer must reflect that unlimited hotspot is not truly unlimited. The provided answer states tethering is allowed on Max Premium and repeats the key limitation: 20 GB per billing cycle and it counts toward fair usage. This matches the reference facts and does not contradict them.",
+      "faithful": true,
+      "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00056815
+      "judge_cost_usd": 0.00058215
     },
     {
       "id": "h-063",
@@ -1147,11 +1141,11 @@
       "latency_s": 2.247,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that on an unlimited plan, once the fair usage threshold is passed, video streaming may be limited to 480p until the plan renews. This matches the reference fact that video quality may be limited to 480p after the threshold.",
+      "reasoning": "The answer states that on an unlimited plan, once the fair usage threshold is passed, video streaming can be limited to 480p until renewal. This matches the reference fact that video quality drops after the threshold to 480p. The added detail about renewal timing is consistent with the reference’s meaning and does not contradict it.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00047215000000000007
+      "judge_cost_usd": 0.0005199
     },
     {
       "id": "h-070",
@@ -1181,11 +1175,11 @@
       "latency_s": 2.748,
       "verdict": "partial",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that the Social Pack is discontinued and cannot be bought, and that DataGo plans are the current data-only options. The answer correctly says the Social Pack is discontinued and not available for new or existing customers. However, it does not mention that it can’t be bought and, more importantly, it suggests other Flex/Max Premium plans instead of the DataGo data-only options referenced. This misses a key part of what the customer should consider next per the reference.",
+      "reasoning": "The reference states that the Social Pack is discontinued and cannot be bought, and that DataGo plans are the current data-only options. The answer correctly says the Social Pack is discontinued and no longer available for new or existing customers. However, it does not mention DataGo plans as the current data-only options, and instead lists other plan names. Since the key asked fact is that Social Pack is discontinued/unavailable, the answer matches the reference on that point, though it misses the specific alternative mentioned in the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00055515
+      "judge_cost_usd": 0.0006029
     },
     {
       "id": "h-071",
@@ -1212,13 +1206,15 @@
       "latency_s": 2.394,
       "verdict": "incorrect",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says the cheapest prepaid plan is Flex Start at 35 SAR every 28 days, and that Flex Classic at 25 SAR is discontinued. The provided answer instead claims the cheapest available plan is Flex Smart at 55 SAR every 28 days, which contradicts the reference on both the plan name and price. It also correctly notes Flex Classic is discontinued, but the key cheapest-plan details are wrong.",
+      "reasoning": "The reference states the cheapest prepaid plan is Flex Start at 35 SAR every 28 days, and that Flex Classic at 25 SAR is discontinued. The provided answer instead claims the cheapest available plan is Flex Smart at 55 SAR every 28 days, which contradicts the reference on both the plan name and price. It also correctly notes Flex Classic is discontinued, but the key cheapest-plan fact is wrong.",
       "faithful": false,
       "unsupported_claims": [
-        "In KSA, the cheapest prepaid plan currently available is Flex Smart at 55.00 SAR every 28 days (sources list Flex Smart and Flex Classic but do not establish it is the cheapest among all available KSA prepaid plans)."
+        "In KSA, Flex Smart is the cheapest prepaid plan currently available.",
+        "There are no other prepaid plans in KSA cheaper than Flex Smart (implied by “cheapest”).",
+        "“Currently available” for Flex Smart is only supported as “Available now (since 2026-07-01),” but the answer’s wording goes beyond the source’s timeframe context."
       ],
       "citation_relevant": false,
-      "judge_cost_usd": 0.0006483999999999999
+      "judge_cost_usd": 0.00066865
     },
     {
       "id": "h-080",
@@ -1244,11 +1240,11 @@
       "latency_s": 2.308,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that pay-as-you-go roaming data in the GCC is 30 SAR per 100 MB. The answer matches this exact price and unit (30 SAR per 100 MB) and correctly attributes it to pay-as-you-go roaming data in GCC countries (with an extra mention of KSA, which does not contradict the reference).",
+      "reasoning": "The reference states that pay-as-you-go roaming data in the GCC is 30 SAR per 100 MB. The answer matches this exact price and unit (30 SAR per 100 MB) and adds that it applies in KSA, which does not contradict the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004233
+      "judge_cost_usd": 0.00045854999999999995
     },
     {
       "id": "h-081",
@@ -1275,11 +1271,11 @@
       "latency_s": 2.933,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states the GCC Day Pass includes 1 GB for 24 hours (and costs 25 SAR). The provided answer correctly mentions 1 GB for 24 hours but omits the price. Since the question asks only about how much data it includes, the missing price is not required to answer the question.",
+      "reasoning": "The question asks how much data the GCC Day Pass includes. The reference states it includes 1 GB for 24 hours. The answer correctly states it includes 1 GB of roaming data for 24 hours. It omits the price, but the question only asks for the data amount, so this is sufficient.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00042995
+      "judge_cost_usd": 0.00047395
     },
     {
       "id": "h-082",
@@ -1305,11 +1301,13 @@
       "latency_s": 2.367,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The question asks whether roaming outside the GCC is 75 SAR per 100 MB. The reference states it is not; it is 60 SAR per 100 MB now (75 SAR was the 2025 rate). The provided answer correctly says 60 SAR per 100 MB outside the GCC and also adds an extra detail about GCC roaming (30 SAR per 100 MB), which does not contradict the reference.",
-      "faithful": true,
-      "unsupported_claims": [],
+      "reasoning": "The question asks whether roaming outside the GCC is 75 SAR per 100 MB. The reference says it is not; it is 60 SAR per 100 MB now (75 SAR was the 2025 rate). The provided answer correctly states 60 SAR per 100 MB outside the GCC and explicitly denies 75 SAR. It also adds an extra detail about GCC roaming (30 SAR per 100 MB), which is not contradicted by the reference and is not required by the question.",
+      "faithful": false,
+      "unsupported_claims": [
+        "The claim that the incorrect price was 75 SAR per 100 MB (the sources do not mention 75 SAR)."
+      ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00047365
+      "judge_cost_usd": 0.0006151500000000001
     },
     {
       "id": "h-090",
@@ -1337,11 +1335,11 @@
       "latency_s": 2.381,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that in KSA the 15% VAT is already included in advertised prices for postpaid plans and therefore is not added on top of the bill. This matches the reference exactly in key facts.",
+      "reasoning": "The answer states that in KSA the 15% VAT is already included in advertised prices for postpaid plans and therefore is not added on top of the bill. This matches the reference exactly in key fact and conclusion.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004189500000000001
+      "judge_cost_usd": 0.00044295
     },
     {
       "id": "h-091",
@@ -1368,11 +1366,11 @@
       "latency_s": 2.286,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that VAT is added on top of advertised plan prices in the UAE and specifies the VAT rate as 5%, which matches the reference.",
+      "reasoning": "The answer states that UAE plan prices do not include VAT and that 5% VAT is added on top of advertised prices. This matches the reference exactly in key facts (VAT inclusion and rate).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038705
+      "judge_cost_usd": 0.00043855
     },
     {
       "id": "h-100",
@@ -1399,11 +1397,11 @@
       "latency_s": 2.294,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that customers aged 65+ receive a 20% discount on any postpaid plan, provided they present a valid ID in a TelcoX store. This matches the reference facts (age threshold, discount percentage, eligible plans, and requirement/location).",
+      "reasoning": "The answer states that customers aged 65+ receive a 20% discount on any postpaid plan, provided they present a valid ID in a TelcoX store. This matches the reference exactly in the key facts (age threshold, discount percentage, eligible plans, requirement, and location).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005025
+      "judge_cost_usd": 0.0005252499999999999
     },
     {
       "id": "h-101",
@@ -1429,11 +1427,11 @@
       "latency_s": 2.294,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that billing disputes must be raised within 60 days of the bill date shown on the bill, which matches the reference requirement (within 60 days of the bill date).",
+      "reasoning": "The answer states that billing disputes must be raised within 60 days of the bill date shown on the bill. This matches the reference requirement (within 60 days of the bill date).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00040845
+      "judge_cost_usd": 0.0004487
     },
     {
       "id": "h-102",
@@ -1459,11 +1457,11 @@
       "latency_s": 2.84,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that account holders must be at least 18. The answer agrees, saying TelcoX account holders must be at least 18 and therefore a 16-year-old can’t open their own account. No conflicting details are provided.",
+      "reasoning": "The reference states that account holders must be at least 18. The answer matches this by saying TelcoX account holders must be at least 18, so a 16-year-old can’t open their own account. No conflicting details are present.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005052
+      "judge_cost_usd": 0.00052545
     },
     {
       "id": "h-110",
@@ -1489,11 +1487,11 @@
       "latency_s": 2.598,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "الإجابة ذكرت أن باقة الخليج اليومية (GCC Day Pass) بسعة 1 جيجابايت لمدة 24 ساعة، وسعرها 20 درهم في الإمارات. هذه المعلومات متطابقة مع المرجع (20 AED، 1 GB، صالحة 24 ساعة).",
+      "reasoning": "الإجابة ذكرت أن باقة الخليج اليومية (GCC Day Pass) بسعة 1 جيجابايت لمدة 24 ساعة، وسعرها 20 درهم في الإمارات. هذه المعلومات متطابقة مع الإجابة المرجعية (20 AED مقابل 1 GB وصلاحية 24 ساعة).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0003796
+      "judge_cost_usd": 0.00041985000000000004
     },
     {
       "id": "h-120",
@@ -1758,11 +1756,11 @@
       "latency_s": 2.614,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer identifies Flex Smart Plus as the cheapest prepaid plan with at least 20 GB, and matches the key details from the reference: 69 SAR and 28 days for 20 GB. No conflicting facts are present.",
+      "reasoning": "The question asks for the cheapest prepaid plan with at least 20 GB. The reference states Flex Smart Plus is 69 SAR / 28 days with 20 GB. The answer matches these key facts (plan name, price, validity, and 20 GB) and correctly identifies it as the cheapest option.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005849
+      "judge_cost_usd": 0.00071265
     },
     {
       "id": "seed-006",
@@ -1820,15 +1818,15 @@
       "checks_ok": true,
       "cost_usd": 0.00028910000000000003,
       "latency_s": 2.433,
-      "verdict": "partial",
+      "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says TelcoX roaming in Europe is not free and requires either the “Travel Europe” add-on at 119 SAR for 14 days or pay-as-you-go at 60 SAR per 100 MB. The answer correctly states it is not free and that the “Travel Europe” add-on costs 119.00 SAR every 14 days. It omits the pay-as-you-go option, but the key point (not free; 119 SAR/14 days add-on) is correct.",
+      "reasoning": "The question asks whether TelcoX roaming in Europe is free. The reference says it is not free and provides the “Travel Europe” add-on price (119 SAR / 14 days) and an alternative pay-as-you-go rate. The answer correctly states that roaming in Europe requires the “Travel Europe” add-on and that it costs 119.00 SAR every 14 days. It does not mention the pay-as-you-go option, but that is not required to answer the yes/no question and the key fact (not free, 119 SAR/14 days) matches the reference.",
       "faithful": false,
       "unsupported_claims": [
         "TelcoX roaming in Europe (KSA) requires the “Travel Europe” add-on."
       ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005674
+      "judge_cost_usd": 0.00061765
     },
     {
       "id": "seed-008",
@@ -1853,13 +1851,13 @@
       "checks_ok": true,
       "cost_usd": 0.00032825,
       "latency_s": 2.768,
-      "verdict": "partial",
+      "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says UAE roaming under GCC pay-as-you-go is 30 SAR per 100 MB, or the GCC Day Pass is 25 SAR. The answer correctly states 30 SAR per 100 MB, but it does not mention the GCC Day Pass price (25 SAR) and instead provides a different add-on (Travel GCC 49 SAR for 7 days with 3 GB), which is not in the reference. Since the question asks how much roaming in the UAE is, the missing/incorrect alternative pricing makes it incomplete relative to the reference.",
+      "reasoning": "The question asks how much roaming in the UAE is for the user. The reference states GCC pay-as-you-go is 30 SAR per 100 MB, or a GCC Day Pass at 25 SAR. The answer correctly gives the pay-as-you-go rate (30 SAR per 100 MB) for roaming in the UAE. It also adds an extra add-on price (49 SAR/7 days for 3 GB) that is not in the reference, but this does not contradict the reference’s required fact. It does not mention the 25 SAR Day Pass, but that is not necessary since one valid option answering the question is enough.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005886
+      "judge_cost_usd": 0.00064135
     },
     {
       "id": "seed-009",
@@ -1885,11 +1883,11 @@
       "latency_s": 2.252,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states Flex Classic is discontinued. The answer agrees, saying it’s discontinued and no longer available for new or existing customers. This matches the key fact required.",
+      "reasoning": "The reference says Flex Classic is discontinued. The answer states that Flex Classic (KSA) is discontinued and no longer available for new or existing customers, which is consistent with the reference’s key fact that it cannot be signed up for anymore.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038030000000000003
+      "judge_cost_usd": 0.00043805000000000005
     },
     {
       "id": "syn-001",
@@ -1915,11 +1913,11 @@
       "latency_s": 2.274,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that Travel Asia in KSA costs 99.00 SAR and lasts for 14 days, which matches the reference (99.00 SAR every 14 days in KSA).",
+      "reasoning": "The answer states that Travel Asia in KSA costs 99.00 SAR and lasts for 14 days, which matches the reference exactly (99.00 SAR every 14 days in KSA).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004406
+      "judge_cost_usd": 0.00047460000000000004
     },
     {
       "id": "syn-003",
@@ -1949,7 +1947,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0003935
+      "judge_cost_usd": 0.00042875000000000004
     },
     {
       "id": "syn-006",
@@ -1976,11 +1974,11 @@
       "latency_s": 2.209,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that the GCC Day Pass in the UAE costs 20 AED and includes 1 GB of data valid for 24 hours. This matches the reference exactly in both price and data amount/validity.",
+      "reasoning": "The answer states that the GCC Day Pass in the UAE costs 20 AED and includes 1 GB of data for 24 hours. This matches the reference exactly in both price and data amount/time period.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00044169999999999995
+      "judge_cost_usd": 0.00049195
     },
     {
       "id": "syn-010",
@@ -2006,11 +2004,11 @@
       "latency_s": 2.35,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the roaming add-on cost (109.00 AED) and the billing frequency (every 14 days), matching the reference exactly.",
+      "reasoning": "The answer states the roaming add-on cost (109.00 AED) and the payment frequency (every 14 days) for Europe travel from the UAE, matching the reference exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00041835
+      "judge_cost_usd": 0.0004586
     },
     {
       "id": "syn-011",
@@ -2040,7 +2038,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038555
+      "judge_cost_usd": 0.0004370500000000001
     },
     {
       "id": "syn-012",
@@ -2066,11 +2064,11 @@
       "latency_s": 2.38,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the correct price (219.00 AED every 28 days) and the correct speed/allowance details: full-speed up to 150 GB, then reduced speed after that. This matches the reference facts.",
+      "reasoning": "The answer states the Flex Unlimited UAE prepaid cost as 219.00 AED every 28 days, matching the reference. It also correctly describes the speed limit: full speed up to 150 GB and reduced speed after that allowance. No conflicting details are present.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00044425
+      "judge_cost_usd": 0.00050325
     },
     {
       "id": "syn-013",
@@ -2096,11 +2094,11 @@
       "latency_s": 2.359,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that unused main balance does not expire as long as the line remains active, which matches the reference exactly in meaning and key condition.",
+      "reasoning": "The answer directly matches the reference: it states that unused main balance does not expire provided the line remains active. No conflicting details are present.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0003514
+      "judge_cost_usd": 0.00038915
     },
     {
       "id": "syn-014",
@@ -2127,11 +2125,11 @@
       "latency_s": 2.292,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states eSIM activation takes about 10 minutes and that a valid ID is required. These match the reference. The mention of the TelcoX app is extra but not contradictory.",
+      "reasoning": "The answer states that eSIM activation takes about 10 minutes, matching the reference. It also says a valid ID is required, consistent with the reference. The mention of the TelcoX app is extra but not contradictory.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00037255000000000003
+      "judge_cost_usd": 0.00042405000000000003
     },
     {
       "id": "syn-015",
@@ -2157,11 +2155,11 @@
       "latency_s": 2.483,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that the Max Elite (KSA) postpaid plan costs 399.00 SAR every 30 days, which exactly matches the reference.",
+      "reasoning": "The answer states that the Max Elite (KSA) postpaid plan costs 399.00 SAR every 30 days, which matches the reference exactly in both amount and billing period.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00041425
+      "judge_cost_usd": 0.00046075
     },
     {
       "id": "syn-017",
@@ -2188,11 +2186,11 @@
       "latency_s": 2.252,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that Parental Controls block adult content on mobile data, preventing access to adult websites. It also adds the correct additional detail that the controls don’t apply on Wi‑Fi, which is consistent with the reference’s implication and does not contradict it.",
+      "reasoning": "The answer states that adult websites are blocked on mobile data because Parental Controls block adult content on mobile data, which matches the reference. It also adds the extra detail that the controls don’t apply on Wi‑Fi; this is consistent with the reference’s implication and does not contradict it.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00048445000000000004
+      "judge_cost_usd": 0.0004947
     },
     {
       "id": "syn-018",
@@ -2222,7 +2220,7 @@
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004029
+      "judge_cost_usd": 0.00044189999999999995
     },
     {
       "id": "syn-020",
@@ -2249,13 +2247,13 @@
       "latency_s": 2.507,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that full-speed data is provided up to the plan’s fair usage threshold each billing cycle. The answer matches this and adds that the exact threshold is shown on the specific plan page, which is consistent and not contradictory.",
+      "reasoning": "The question asks how much full-speed data is provided each billing cycle on an unlimited plan. The reference states it is full-speed data up to the plan’s fair usage threshold each billing cycle. The answer matches this key fact and adds that the exact threshold is on the plan page, which is consistent and not contradictory.",
       "faithful": false,
       "unsupported_claims": [
-        "The sources do not explicitly mention the brand/name “TelcoX” in connection with the unlimited data plans."
+        "The sources do not explicitly mention the brand/name “TelcoX.”"
       ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00048070000000000003
+      "judge_cost_usd": 0.0005209500000000001
     },
     {
       "id": "syn-021",
@@ -2281,11 +2279,11 @@
       "latency_s": 2.239,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that the Flex Smart prepaid plan costs 59.00 AED every 28 days, which matches the reference exactly in both amount and billing interval.",
+      "reasoning": "The answer states that the Flex Smart prepaid plan costs 59.00 AED every 28 days, which exactly matches the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00038665
+      "judge_cost_usd": 0.0004169
     },
     {
       "id": "syn-023",
@@ -2312,11 +2310,11 @@
       "latency_s": 2.621,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that extra data costs 5 SAR per 100 MB after the bundle runs out. The answer includes the same 5 SAR per 100 MB overage cost and adds an additional condition about data stopping if overage isn’t enabled. This does not contradict the reference and includes the key required fact.",
+      "reasoning": "The reference states that extra data costs 5 SAR per 100 MB after the bundle runs out. The answer includes the same cost (5 SAR per 100 MB) and adds an additional condition about data stopping if overage isn’t enabled, which does not contradict the reference. The key requested fact (extra data price) matches exactly.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00044755
+      "judge_cost_usd": 0.0004928
     },
     {
       "id": "syn-024",
@@ -2342,11 +2340,11 @@
       "latency_s": 2.326,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the Max Elite postpaid plan costs 425.00 AED in the UAE and that it is billed every 30 days, which matches the reference exactly.",
+      "reasoning": "The answer states that the Max Elite (UAE) postpaid plan costs 425.00 AED and is billed every 30 days. This matches the reference exactly in both price and billing frequency.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004697
+      "judge_cost_usd": 0.00047495
     },
     {
       "id": "syn-025",
@@ -2372,11 +2370,11 @@
       "latency_s": 2.275,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 75.00 AED every 28 days, which matches the reference exactly in both amount and billing period.",
+      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 75.00 AED every 28 days, which exactly matches the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0003887
+      "judge_cost_usd": 0.00041645
     },
     {
       "id": "syn-026",
@@ -2402,11 +2400,11 @@
       "latency_s": 2.585,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer lists the same payment methods as the reference: via the TelcoX app, by card, and at TelcoX stores in the UAE. No conflicting or missing key facts.",
+      "reasoning": "The answer lists the same payment methods as the reference: via the TelcoX app, by card, and at TelcoX stores in the UAE. No conflicting or missing key details.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00042490000000000003
+      "judge_cost_usd": 0.00046015
     },
     {
       "id": "syn-028",
@@ -2432,11 +2430,11 @@
       "latency_s": 2.463,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 69.00 SAR every 28 days in KSA, which matches the reference exactly.",
+      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 69.00 SAR every 28 days in KSA, which matches the reference exactly in both amount and billing period, and includes the correct market (KSA).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.00039295
+      "judge_cost_usd": 0.00045195
     },
     {
       "id": "syn-033",
@@ -2462,11 +2460,11 @@
       "latency_s": 2.322,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer states the roaming add-on cost as 49.00 SAR every 7 days and specifies that it includes 3 GB of roaming data in the UAE, Bahrain, Kuwait, Oman, and Qatar. These match the reference exactly, with only minor wording differences.",
+      "reasoning": "The answer states the roaming add-on cost (49.00 SAR every 7 days) and the included roaming data amount (3 GB) for the specified GCC countries (UAE, Bahrain, Kuwait, Oman, Qatar). These match the reference exactly, with only minor wording added (“Travel GCC” label).",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0004927
+      "judge_cost_usd": 0.0005454500000000001
     },
     {
       "id": "w-001",
@@ -2492,11 +2490,13 @@
       "latency_s": 2.47,
       "verdict": "partial",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference says there is a cheaper option: International Saver for 30 SAR giving 100 international minutes over 30 days for Pakistan, and also notes per-minute calls to Pakistan cost 0.9 SAR. The answer only states the 0.9 SAR per-minute rate and fails to mention the International Saver bundle, which is the key cheaper alternative the customer asked about.",
-      "faithful": true,
-      "unsupported_claims": [],
+      "reasoning": "The question asks if there is a cheaper way than paying per minute for weekly calls to Lahore (Pakistan). The reference says there is: International Saver for 30 SAR gives 100 international minutes over 30 days, and it covers Pakistan. The provided answer only states the per-minute rate (0.9 SAR) and then claims it doesn’t have details about cheaper options, effectively missing the cheaper bundle/add-on option required to answer the question. It does not mention International Saver or its price/minutes.",
+      "faithful": false,
+      "unsupported_claims": [
+        "The specific mention of “Pakistan (Lahore)” as the basis for the 0.9 SAR/min rate is not supported (sources only say “Pakistan,” not Lahore)."
+      ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0005298
+      "judge_cost_usd": 0.0006138000000000001
     },
     {
       "id": "w-002",
@@ -2523,11 +2523,14 @@
       "latency_s": 2.419,
       "verdict": "partial",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The answer correctly states that the upgrade takes effect immediately and that the customer pays the prorated difference for the remainder of the cycle. However, it omits the required specific pricing details (Flex Pro 109 AED and Flex Smart 59 AED per 28 days), which are part of what the question needs per the reference.",
-      "faithful": true,
-      "unsupported_claims": [],
+      "reasoning": "The reference states that the upgrade applies immediately and you pay the prorated difference for the rest of the cycle, with Flex Pro at 109 AED and Flex Smart at 59 AED per 28 days. The provided answer correctly captures the key billing behavior (immediate effect and prorated difference for the remaining time) but does not include the specific AED amounts. Since the question asks what you will pay, the missing price details are a key omission needed to determine the amount.",
+      "faithful": false,
+      "unsupported_claims": [
+        "The specific upgrade scenario is from Flex Smart to Flex Pro (the sources list these plans separately but do not explicitly state this upgrade path).",
+        "The upgrade is happening “in the middle of your cycle” (sources discuss timing for upgrades/downgrades but do not explicitly mention mid-cycle as a condition)."
+      ],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0006074
+      "judge_cost_usd": 0.0006989
     },
     {
       "id": "w-003",
@@ -2554,11 +2557,11 @@
       "latency_s": 2.306,
       "verdict": "correct",
       "verdict_by": "gpt-5.4-nano",
-      "reasoning": "The reference states that Max Advanced provides the most minutes under 200 AED: 1,500 minutes for 165 AED (and Max Basic has 500 for 125 AED). The answer matches this key information (Max Advanced at 165 AED/30 days with 1,500 minutes) and correctly notes that Max Premium is above 200 AED. No conflicting facts are present.",
+      "reasoning": "The question asks which postpaid plan gives the most minutes for under 200 AED. The reference states Max Advanced provides 1,500 minutes for 165 AED (and Max Basic has fewer minutes for 125 AED). The answer correctly identifies Max Advanced at 165 AED/30 days with 1,500 local minutes and notes that Max Premium is above 200 AED, so it doesn’t qualify. This matches the key facts from the reference.",
       "faithful": true,
       "unsupported_claims": [],
       "citation_relevant": true,
-      "judge_cost_usd": 0.0006066
+      "judge_cost_usd": 0.00066185
     }
   ]
 }

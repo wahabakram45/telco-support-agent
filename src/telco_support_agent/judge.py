@@ -28,7 +28,17 @@ Verdicts:
 
 Rules:
 - Judge facts, not style or length. Numbers must match exactly (25 SAR is not 20 SAR).
-- The reference may be shorter than a good answer; don't penalize correct extra detail.
+- Grade against what the QUESTION asks. The reference is evidence, not a checklist: a detail
+  in the reference that the question didn't ask for is not required (asked "how much data?",
+  "12 GB" is correct without the price). If the question asks for an option, the cheapest way,
+  or a yes/no, one valid option that answers it is enough; the reference listing two is not.
+- A claim missing from the reference is not wrong by itself. Ask whether it is false or just
+  extra: extra true details are fine; a false one (a wrong price, a plan applied to a country
+  or market it doesn't cover) counts as a contradiction.
+- A misleading lead is a contradiction: if the answer opens with the wrong yes/no or recommends
+  an option that doesn't apply, it is "incorrect" even if later sentences fix it.
+- Your verdict must follow your reasoning: if you conclude the key facts are right and only a
+  minor aside is missing, the verdict is "correct".
 - If the answer is in another language, judge its meaning.
 Write your reasoning first, then the verdict."""
 

@@ -54,10 +54,10 @@ Pydantic comes back throughout the project: request and response models in FastA
 - [x] Lesson [05 — Retrieval evals](learn/05-retrieval-evals.md): recall@k, precision@k, MRR, nDCG; building a golden set
 - [x] Build: retrieval metrics, 80-question golden set (`data/eval/golden.yaml`), eval harness, baseline
 - [x] Drill: interview-bank §05 — 8/8
-- [ ] Lesson [06 — Generation evals](learn/06-generation-evals.md): faithfulness, answer relevance, correctness; LLM-as-judge and calibrating the judge against human labels
-- [ ] Build: generation evals with a calibrated LLM judge; CI regression gate (retrieval + generation)
+- [x] Lesson [06 — Generation evals](learn/06-generation-evals.md): faithfulness, answer relevance, correctness; LLM-as-judge and calibrating the judge against human labels
+- [x] Build: generation evals with a calibrated LLM judge; CI regression gate (retrieval + generation)
 - [ ] Drill: interview-bank §06
-- [ ] Record baseline in the results table below
+- [x] Record baseline in the results table below (judge-v2, kappa 0.82 vs human labels)
 
 ## Phase 4 — Better retrieval  (week 5)
 - [ ] Lesson 07 — BM25 & hybrid search: sparse vs dense, Reciprocal Rank Fusion
@@ -91,7 +91,7 @@ Pydantic comes back throughout the project: request and response models in FastA
 
 | Version | Recall@5 | MRR | Faithfulness | Answer correctness | Tool-call acc. | p95 latency | Cost / 1k queries |
 |---|---|---|---|---|---|---|---|
-| v0 naive RAG | 0.871 | 0.902 | 0.913 | 0.849 | – | 6.6 s | $0.29 |
+| v0 naive RAG | 0.871 | 0.902 | 0.899 | 0.884 | – | 6.6 s | $0.29 |
 | v1 + hybrid | | | | | – | | |
 | v2 + reranker | | | | | – | | |
 | v3 + agent | | | | | | | |

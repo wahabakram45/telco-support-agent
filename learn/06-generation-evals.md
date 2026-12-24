@@ -276,6 +276,19 @@ uv run python scripts/calibrate_judge.py judge-v2
 Tell me what you want to change, and we'll iterate the way we did with the system prompt in lesson
 04.
 
+**What happened (judge-v2, now the baseline).** Kappa went from 0.56 (75% agreement, 6
+disagreements) to 0.82 (92%, 2 disagreements) on the same 24 answers. Four new rules: grade against
+what the *question* asks (the reference is evidence, not a checklist); a claim missing from the
+reference is wrong only if it's false; a misleading lead is a contradiction; the verdict must follow
+the reasoning. Correctness over all 80 questions rose 0.849 → 0.884, because the old judge was too
+harsh, not because the bot improved. Caveats:
+- **A new regression.** h-033 ("Yes—Flex Start includes 5 GB…") went from partial to *correct*; the
+  judge read past the wrong "Yes". Loosening a judge to stop false failures can hide real ones.
+  This is recorded as a known weakness, not patched with a one-off rule (that would overfit).
+- **0.82 is optimistic.** We tuned the prompt on the same 24 labels. The honest number needs
+  fresh labels, the same dev/test split as lesson 05.
+- **Judge noise.** Faithfulness moved −0.014 with its prompt unchanged.
+
 <details>
 <summary>Read only after Task 2: what I noticed in the judge's reasoning</summary>
 

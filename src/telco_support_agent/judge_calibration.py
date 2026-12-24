@@ -6,7 +6,7 @@ anchored) → a human fills in a verdict per answer → compare with the judge's
 
 import hashlib
 import random
-from collections import Counter  # noqa: F401  (you'll need it)
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -85,10 +85,16 @@ def cohen_kappa(a: list[str], b: list[str]) -> float:
     using it).
     1 = perfect agreement, 0 = no better than chance, < 0 = worse than chance.
     """
-    # TODO(you) — lesson 06, Task 1. Raise ValueError for empty or different-length lists.
-    # Edge case: if p_chance is 1 (both raters used one and the same label for everything),
-    # return 1.0 instead of dividing by zero.
-    raise NotImplementedError
+    if len(a) != len(b) or not a:
+        raise ValueError("need two non-empty label lists of the same length")
+    n = len(a)
+    p_observed = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    count_a, count_b = Counter(a), Counter(b)
+    # chance that both pick label L independently = (count_a[L]/n) * (count_b[L]/n)
+    p_chance = sum(count_a[label] * count_b[label] for label in set(a) | set(b)) / n**2
+    if p_chance == 1:  # both raters used one and the same label for everything
+        return 1.0
+    return (p_observed - p_chance) / (1 - p_chance)
 
 
 def confusion(human: list[str], judge: list[str]) -> dict[str, dict[str, int]]:
