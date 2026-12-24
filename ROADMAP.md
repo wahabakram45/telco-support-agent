@@ -56,7 +56,7 @@ Pydantic comes back throughout the project: request and response models in FastA
 - [x] Drill: interview-bank §05 — 8/8
 - [x] Lesson [06 — Generation evals](learn/06-generation-evals.md): faithfulness, answer relevance, correctness; LLM-as-judge and calibrating the judge against human labels
 - [x] Build: generation evals with a calibrated LLM judge; CI regression gate (retrieval + generation)
-- [ ] Drill: interview-bank §06
+- [x] Drill: interview-bank §06 — 8/8
 - [x] Record baseline in the results table below (judge-v2, kappa 0.82 vs human labels)
 
 ## Phase 4 — Better retrieval  (week 5)
