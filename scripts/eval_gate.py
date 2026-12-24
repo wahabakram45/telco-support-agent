@@ -20,7 +20,7 @@ from telco_support_agent.generation_eval import (
 )
 from telco_support_agent.golden import load_corpus_chunks, load_golden
 from telco_support_agent.judge import Judge
-from telco_support_agent.retrieval import Retriever
+from telco_support_agent.retrieval import make_retriever
 from telco_support_agent.retrieval_eval import RESULTS_DIR, RetrievalReport, evaluate
 
 # metric: largest allowed drop vs the baseline
@@ -69,7 +69,7 @@ def main() -> None:
     baseline = RetrievalReport.model_validate_json(
         (RESULTS_DIR / f"retrieval_{args.baseline}.json").read_text()
     )
-    current = evaluate(items, Retriever(), chunks)
+    current = evaluate(items, make_retriever(), chunks)  # follows RETRIEVAL_MODE
     failures += check_drops("retrieval", current.overall, baseline.overall, RETRIEVAL_MAX_DROP)
 
     if not args.retrieval_only:

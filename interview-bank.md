@@ -711,3 +711,74 @@ updates), and the judge adds its own variance. So:
 A gate that fails randomly gets ignored, so tune it on observed variance.
 *Project example:* "Retrieval may drop at most 0.02; correctness 0.06; refusal accuracy never below
 0.85. About $0.05 per PR."
+
+---
+
+## 07 — BM25 & hybrid search
+
+**Q1. Dense retrieval misses "*123#" and "Max Elite". Why, and what fixes it?**
+An embedding compresses a chunk into one point that captures its overall meaning. A rare
+identifier is one token among many and barely moves that point, and the model may never have seen
+it. Keyword search matches it exactly, and BM25's IDF makes rare terms count the most. Fix: hybrid
+retrieval, dense plus BM25 fused with RRF.
+*Project example:* "'Can I use my data in Bahrain?' missed entirely with embeddings; BM25 matched
+'Bahrain' literally in the GCC plan pages, and hybrid put the right chunk at rank 1."
+
+**Q2. Write BM25 for one term. What do k1 and b do?**
+`idf · tf · (k1 + 1) / (tf + k1 · (1 − b + b · len / avg_len))`, with
+`idf = ln(1 + (N − df + 0.5) / (df + 0.5))`, summed over the query's terms.
+- **k1** (1.2–2.0) controls how fast term frequency saturates; the term's contribution is capped at
+  `idf · (k1 + 1)`.
+- **b** (0.75) controls length normalization: 0 ignores length, 1 fully normalizes by relative
+  length.
+
+**Q3. Why does BM25 saturate term frequency?**
+Evidence has diminishing returns: the first mention of "roaming" says the chunk is about roaming;
+the tenth adds little. With raw TF (plain TF-IDF), a long or keyword-stuffed document outranks a
+short focused one. Saturation plus length normalization stops keyword stuffing and favors focused
+chunks.
+
+**Q4. Why can't you add a cosine score to a BM25 score?**
+Different scales and distributions. Cosine sits in a narrow band (around 0.2–0.6 here); BM25 is
+unbounded and varies with query length and term rarity, so one dominates arbitrarily. Options:
+- normalize per query (min-max or z-score) and take a weighted sum, which is fragile and needs
+  tuning;
+- use rank-based fusion (RRF), which needs no tuning;
+- rerank the merged candidates with a cross-encoder.
+
+**Q5. Explain RRF. What does k = 60 do compared with k = 1?**
+Each document scores `Σ 1 / (k + rank)` over the lists it appears in; scores are ignored, only ranks
+count. Documents that several retrievers agree on rise. k flattens the curve:
+- with k = 1, rank 1 is worth 1.5 times rank 2, so the top of each list dominates;
+- with k = 60, ranks 1 and 2 are nearly equal, so appearing in both lists matters more than exact
+  position.
+
+60 is the paper's default, and the one used by Elasticsearch, OpenSearch and Qdrant.
+*Project example:* "Sweeping k over 10/30/60 and candidate depth over 10/20/40 didn't move hit@5 or
+MRR on our 73 questions. That robustness is why RRF is the default."
+
+**Q6. Hybrid improved hit@5 by 0.014 on 73 questions. Ship it?**
+Not on the average alone: 0.014 is one question, inside the confidence interval. Look at
+per-question changes. We saw 3 wins (including a full miss fixed), 5 small losses (a second relevant
+chunk pushed out of the top 5) and 1 mixed. Then check what users actually get: run the generation
+eval and see whether over-refusal and correctness move. Weigh it against the cost: here hybrid adds
+~0.04 ms and no API call, so a real fix for exact-term questions is cheap. Decide on answer quality,
+and document the decision either way.
+
+**Q7. When would BM25 alone beat embeddings? When is it useless?**
+- **It wins on:** catalogues, codes, part numbers, legal and medical terms, names, and domains the
+  embedding model never saw. It also needs no GPU or API and explains itself.
+- **It's useless for:** paraphrase ("share my phone's internet" vs "tethering"), vague questions, and
+  cross-language queries (an Arabic question against English chunks shares no tokens).
+
+On our set, BM25 alone tied dense on hit@5 but lost 0.08 recall.
+
+**Q8. Where would you run hybrid search for 50 million documents?**
+Not in-process. Choose one of:
+- **Elasticsearch or OpenSearch:** mature BM25 with per-language analyzers, approximate kNN vectors
+  and built-in RRF. The obvious choice if the company already runs it.
+- **A vector database with sparse-plus-dense support:** Qdrant, Weaviate, Milvus or Pinecone.
+- **Postgres** with `tsvector` and `pgvector`, if it must be one database and the scale fits.
+
+Consider learned sparse models (SPLADE, BGE-M3) for synonym-aware keyword search. Measure the
+latency budget for both retrievers in parallel, plus fusion.

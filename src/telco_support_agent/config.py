@@ -17,6 +17,8 @@ class Settings(BaseSettings):
     embedding_model: str = "text-embedding-3-small"
     price_embedding_per_m: float = 0.0
     vector_store: Literal["numpy", "chroma"] = "chroma"
+    # Lesson 07: dense (embeddings), sparse (BM25), or hybrid (both, fused with RRF).
+    retrieval_mode: Literal["dense", "sparse", "hybrid"] = "dense"
     # The LLM judge (lesson 06). Empty = the same model as LLM_MODEL, at the same prices.
     judge_model: str = ""
     price_judge_input_per_m: float = 0.0

@@ -4,13 +4,15 @@ Run: uv run python scripts/eval_retrieval.py                     # print the rep
      uv run python scripts/eval_retrieval.py --misses            # what was retrieved for each miss
      uv run python scripts/eval_retrieval.py --save baseline     # save to data/eval/results/
      uv run python scripts/eval_retrieval.py --compare baseline  # deltas against a saved run
+     uv run python scripts/eval_retrieval.py --mode hybrid --compare baseline --diff   # lesson 07
 """
 
 import argparse
 import json
 
+from telco_support_agent.config import get_settings
 from telco_support_agent.golden import load_corpus_chunks, load_golden
-from telco_support_agent.retrieval import Retriever
+from telco_support_agent.retrieval import HybridRetriever
 from telco_support_agent.retrieval_eval import METRICS, RESULTS_DIR, RetrievalReport, evaluate
 
 
@@ -47,22 +49,49 @@ def show_misses(report: RetrievalReport) -> None:
             print(f"      {i:>2}. {x.score:.3f}  {x.chunk_id:<40} {mark}")
 
 
+def show_diff(report: RetrievalReport, baseline: RetrievalReport) -> None:
+    """Per-question changes vs the baseline: an average hides wins and losses that cancel."""
+    before = {r.id: r for r in baseline.items}
+    changed = [
+        (r, before[r.id])
+        for r in report.items
+        if r.id in before and (r.mrr, r.recall) != (before[r.id].mrr, before[r.id].recall)
+    ]
+    print(f"\n{len(changed)} questions changed (mrr / recall, baseline → now):")
+    for r, b in sorted(changed, key=lambda x: x[0].mrr - x[1].mrr):
+        up, down = r.mrr > b.mrr or r.recall > b.recall, r.mrr < b.mrr or r.recall < b.recall
+        sign = "~" if up and down else "+" if up else "-"  # ~ = mixed
+        print(
+            f"  {sign} [{r.id}] mrr {b.mrr:.2f} → {r.mrr:.2f}   recall {b.recall:.2f} → "
+            f"{r.recall:.2f}   {r.question[:60]}"
+        )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--k", type=int, default=5)
     parser.add_argument("--save", metavar="LABEL", help="save the run under this label")
     parser.add_argument("--compare", metavar="LABEL", help="show deltas against a saved run")
     parser.add_argument("--misses", action="store_true", help="print every miss in detail")
+    parser.add_argument("--diff", action="store_true", help="per-question changes (with --compare)")
+    parser.add_argument(
+        "--mode", choices=["dense", "sparse", "hybrid"], help="default: RETRIEVAL_MODE"
+    )
+    parser.add_argument("--rrf-k", type=int, default=60, help="RRF constant (hybrid only)")
+    parser.add_argument("--candidates", type=int, default=20, help="per-retriever depth (hybrid)")
     args = parser.parse_args()
 
-    report = evaluate(
-        load_golden(), Retriever(), load_corpus_chunks(), k=args.k, label=args.save or "dev"
-    )
+    chunks = load_corpus_chunks()
+    mode = args.mode or get_settings().retrieval_mode
+    retriever = HybridRetriever(mode, candidates=args.candidates, rrf_k=args.rrf_k)
+    report = evaluate(load_golden(), retriever, chunks, k=args.k, label=args.save or "dev")
     baseline = None
     if args.compare:
         path = RESULTS_DIR / f"retrieval_{args.compare}.json"
         baseline = RetrievalReport(**json.loads(path.read_text()))
     show(report, baseline)
+    if args.diff and baseline:
+        show_diff(report, baseline)
     if args.misses:
         show_misses(report)
     if args.save:

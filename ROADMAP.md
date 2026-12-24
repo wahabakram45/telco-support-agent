@@ -60,7 +60,7 @@ Pydantic comes back throughout the project: request and response models in FastA
 - [x] Record baseline in the results table below (judge-v2, kappa 0.82 vs human labels)
 
 ## Phase 4 — Better retrieval  (week 5)
-- [ ] Lesson 07 — BM25 & hybrid search: sparse vs dense, Reciprocal Rank Fusion
+- [ ] Lesson [07 — BM25 & hybrid search](learn/07-hybrid-search.md): sparse vs dense, Reciprocal Rank Fusion
 - [ ] Lesson 08 — Rerankers: bi-encoder vs cross-encoder, latency trade-off
 - [ ] Lesson 09 — ➕ Query understanding: query rewriting, metadata filters, multi-turn follow-ups ("and what about roaming?")
 - [ ] Build each one and show its eval delta

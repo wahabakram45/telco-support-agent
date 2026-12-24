@@ -70,6 +70,9 @@ class VectorIndex:
     def __len__(self) -> int:
         return len(self.chunks)
 
+    def all_chunks(self) -> list[Chunk]:
+        return list(self.chunks)
+
     def search(
         self, query_vector: np.ndarray, k: int = 5, where: dict[str, Any] | None = None
     ) -> list[SearchResult]:

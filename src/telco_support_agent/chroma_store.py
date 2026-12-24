@@ -57,6 +57,12 @@ class ChromaIndex:
     def __len__(self) -> int:
         return self.collection.count()
 
+    def all_chunks(self) -> list[Chunk]:
+        """Every chunk, in id order: the BM25 index is built from these (lesson 07)."""
+        result = self.collection.get(include=["metadatas"])
+        pairs = sorted(zip(result["ids"], result["metadatas"], strict=True))
+        return [Chunk.model_validate_json(meta["chunk_json"]) for _, meta in pairs]
+
     @classmethod
     def build(
         cls, chunks: list[Chunk], vectors: np.ndarray, model: str, path: Path = CHROMA_DIR
