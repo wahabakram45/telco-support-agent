@@ -14,6 +14,52 @@ change we measure. One question to keep in mind: our 4 retrieval misses are "Dub
 
 ## Part A — Concepts
 
+### 0. Vocabulary: "chunk" = the thing we search
+
+Throughout this lesson, **chunk** means the same thing it has since lesson 02: **one piece of one
+document**, the unit that gets indexed, retrieved and shown to the LLM.
+
+How we get them (`chunk_by_headings`, lesson 02):
+- **Corpus:** our markdown documents in `data/docs/` (`plans/`, `policy/`, `faq/`).
+- **Split:** each document is cut at its headings, and any section over 300 tokens is cut again.
+- **Name:** each piece is `<doc_id>#<n>`. `faq-roaming` becomes `faq-roaming#0` … `faq-roaming#6`.
+- **Total:** 201 chunks for the whole corpus.
+- **Metadata:** every chunk keeps its document's metadata (market, doc type, dates, whether it's
+  superseded). That's what the `where={"market": ...}` filters use.
+- **Context header:** every chunk gets a header prepended (`context`, e.g. "Travel GCC (UAE)"). The
+  header + text is `embed_text`, which is what we embed **and** what BM25 indexes.
+
+A real one, `plan-travel-gcc-uae#0` (its `embed_text`):
+
+```
+Travel GCC (UAE)
+
+Roaming add-on from TelcoX UAE.
+**Price:** 45.00 AED every 7 days
+**Available now** (since 2026-01-01).
+| Roaming data | 3 GB in Saudi Arabia, Bahrain, Kuwait, Oman, Qatar |   (plus a few more rows)
+```
+
+**Why search chunks and not whole documents?**
+- **Precision:** a match points at the section that answers, not a 3-page policy.
+- **Fit:** only a few chunks fit in the LLM's prompt.
+- **Sharper scores:** each chunk's embedding is about one topic.
+
+**Chunk = "document" in the textbooks.** Search literature (and BM25's formula) says "document"
+for whatever unit you index. Here that unit is a chunk. So in §3:
+- **N** = 201, the number of chunks;
+- **df** = how many *chunks* contain the word;
+- **len** = the chunk's length in tokens;
+- **avg_len** = the average over all chunks (~32 tokens after dropping stopwords).
+
+When this lesson says "a short chunk scores higher", it means a short *section*, not a short file.
+
+**Chunking choices change keyword search too:**
+- Big chunks would dilute BM25's length normalization.
+- Tiny chunks would split "Bahrain" from the price it belongs to.
+
+Our heading-based chunks keep one plan's facts together, which is why the Bahrain question works.
+
 ### 1. Dense vs sparse retrieval
 
 | | **Dense** (embeddings, lesson 03) | **Sparse** (keywords: BM25) |
