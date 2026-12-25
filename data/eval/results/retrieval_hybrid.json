@@ -1,0 +1,5649 @@
+{
+  "created": "2026-12-25T23:54:27",
+  "label": "hybrid",
+  "k": 5,
+  "config": {
+    "embedding_model": "text-embedding-3-small",
+    "index_chunks": 201,
+    "corpus_chunks": 201,
+    "golden_sha": "d0bad603f053"
+  },
+  "n_items": 80,
+  "n_scored": 73,
+  "skipped": [
+    "h-120",
+    "h-121",
+    "h-122",
+    "h-123",
+    "seed-003",
+    "seed-004",
+    "seed-006"
+  ],
+  "overall": {
+    "hit": 0.958904109589041,
+    "recall": 0.8684931506849315,
+    "precision": 0.27945205479452057,
+    "mrr": 0.9155251141552511,
+    "ndcg": 0.8473888521719926,
+    "distractor": 0.0821917808219178
+  },
+  "ci95": {
+    "hit": [
+      0.9041095890410958,
+      1.0
+    ],
+    "recall": [
+      0.8045662100456621,
+      0.9246575342465754
+    ],
+    "precision": [
+      0.24383561643835616,
+      0.3205479452054794
+    ],
+    "mrr": [
+      0.8561643835616438,
+      0.9657534246575342
+    ],
+    "ndcg": [
+      0.7830253049931662,
+      0.9046733091718198
+    ],
+    "distractor": [
+      0.0273972602739726,
+      0.1506849315068493
+    ]
+  },
+  "hit_curve": {
+    "1": 0.8767123287671232,
+    "3": 0.958904109589041,
+    "5": 0.958904109589041,
+    "10": 0.958904109589041
+  },
+  "by_category": {
+    "buried_fact": {
+      "n": 3.0,
+      "hit": 1.0,
+      "recall": 0.8333333333333334,
+      "precision": 0.26666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.8710490642551528,
+      "distractor": 0.0
+    },
+    "discontinued": {
+      "n": 3.0,
+      "hit": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "precision": 0.13333333333333333,
+      "mrr": 0.6666666666666666,
+      "ndcg": 0.6666666666666666,
+      "distractor": 0.3333333333333333
+    },
+    "market_rule": {
+      "n": 2.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.8,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    "multi_doc": {
+      "n": 6.0,
+      "hit": 1.0,
+      "recall": 0.7333333333333334,
+      "precision": 0.43333333333333335,
+      "mrr": 0.9166666666666666,
+      "ndcg": 0.6788404182715171,
+      "distractor": 0.3333333333333333
+    },
+    "multilingual": {
+      "n": 3.0,
+      "hit": 0.6666666666666666,
+      "recall": 0.38888888888888884,
+      "precision": 0.20000000000000004,
+      "mrr": 0.4444444444444444,
+      "ndcg": 0.3573114111237836,
+      "distractor": 0.0
+    },
+    "near_duplicate": {
+      "n": 4.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.30000000000000004,
+      "mrr": 1.0,
+      "ndcg": 0.9909851083291633,
+      "distractor": 0.5
+    },
+    "paraphrase": {
+      "n": 17.0,
+      "hit": 0.9411764705882353,
+      "recall": 0.8039215686274509,
+      "precision": 0.24705882352941178,
+      "mrr": 0.8823529411764706,
+      "ndcg": 0.7722021746318234,
+      "distractor": 0.0
+    },
+    "price_history": {
+      "n": 3.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.20000000000000004,
+      "mrr": 0.8333333333333334,
+      "ndcg": 0.8769765845238191,
+      "distractor": 0.3333333333333333
+    },
+    "regional": {
+      "n": 4.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.35000000000000003,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    "single_fact": {
+      "n": 20.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.23000000000000004,
+      "mrr": 0.975,
+      "ndcg": 0.9740637329553106,
+      "distractor": 0.0
+    },
+    "superseded_policy": {
+      "n": 3.0,
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.26666666666666666,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    "unlimited_fair_usage": {
+      "n": 5.0,
+      "hit": 1.0,
+      "recall": 0.7333333333333333,
+      "precision": 0.32,
+      "mrr": 1.0,
+      "ndcg": 0.7795360916108443,
+      "distractor": 0.0
+    }
+  },
+  "items": [
+    {
+      "id": "h-001",
+      "category": "single_fact",
+      "question": "How much is the late payment fee on a postpaid bill?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "postpaid-billing-ksa#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#1",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#2",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#7",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#4",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-002",
+      "category": "single_fact",
+      "question": "How much does it cost per minute to call Pakistan?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "international-calling-uae#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#1",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#4",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#3",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#3",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-003",
+      "category": "single_fact",
+      "question": "How long does it take to port my number to TelcoX?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "number-porting-ksa#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#4",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#3",
+          "score": 0.0311,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#1",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#5",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#9",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-support-contact#0",
+          "score": 0.0281,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#1",
+          "score": 0.0255,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-004",
+      "category": "single_fact",
+      "question": "What number do I call for customer support?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "customer-support-contact#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#4",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#0",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#1",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#1",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#12",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#6",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#3",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-005",
+      "category": "single_fact",
+      "question": "What does the International Saver add-on include?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "international-calling-ksa#5",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-asia-ksa#0",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-ksa#0",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#6",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#0",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#1",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-006",
+      "category": "single_fact",
+      "question": "Do I pay extra to use 5G?",
+      "market": "UAE",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "faq-network-devices#2",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#1",
+          "score": 0.0317,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#2",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#4",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#1",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#4",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.6,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-007",
+      "category": "single_fact",
+      "question": "Which cities have 5G coverage in Saudi Arabia?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "5g-coverage-devices#1",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#0",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#4",
+          "score": 0.0304,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#0",
+          "score": 0.0298,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#2",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-ksa#0",
+          "score": 0.0283,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.8503449055347546,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-008",
+      "category": "single_fact",
+      "question": "How many lines can I register with one Emirates ID?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "customer-id-requirements#2",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#3",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#1",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#4",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#5",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#1",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.0268,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#0",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714574,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-009",
+      "category": "single_fact",
+      "question": "How long does it take to get a refund once it's approved?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "refunds-cancellation#4",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#4",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#5",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#5",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#6",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#2",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#2",
+          "score": 0.026,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#1",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-010",
+      "category": "paraphrase",
+      "question": "I lost my phone. Will I have to pay for a new SIM card?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "faq-network-devices#6",
+          "score": 0.0328,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#4",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#3",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#1",
+          "score": 0.0306,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#2",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#3",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#3",
+          "score": 0.0263,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#8",
+          "score": 0.0258,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.5950427489208391,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-011",
+      "category": "paraphrase",
+      "question": "I'm visiting Dubai for two weeks as a tourist. Can I get a SIM?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "sim-replacement-esim#1",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#0",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0263,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#1",
+          "score": 0.0164,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-uae#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#4",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#6",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-012",
+      "category": "paraphrase",
+      "question": "My kid uses my old phone. Can I stop them seeing inappropriate websites?",
+      "market": "KSA",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "parental-controls#3",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#1",
+          "score": 0.0313,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0271,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.027,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#0",
+          "score": 0.0164,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#2",
+          "score": 0.0161,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#4",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#5",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#4",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#4",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.33220066438082313,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-013",
+      "category": "paraphrase",
+      "question": "If I move to a cheaper plan, when does the change kick in?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-change-rules#1",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#2",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#4",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#6",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0296,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#4",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#2",
+          "score": 0.0275,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#4",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#1",
+          "score": 0.027,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.3868528072345416,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-014",
+      "category": "paraphrase",
+      "question": "Can I share my phone's internet with my laptop?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "faq-network-devices#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#4",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0304,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.0263,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0262,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.0159,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#7",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.8262346571285599,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-015",
+      "category": "paraphrase",
+      "question": "I haven't paid my bill for over a month. What happens now?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "postpaid-billing-uae#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#1",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#2",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#4",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#4",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#1",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#7",
+          "score": 0.0275,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0267,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#6",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-016",
+      "category": "paraphrase",
+      "question": "My mobile data just stopped working after I used my whole bundle. Why?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "out-of-bundle-charges-uae#3",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#4",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#5",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#2",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#7",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#1",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-020",
+      "category": "multi_doc",
+      "question": "I'm going to Turkey for a week. What's the cheapest way to get roaming data?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.0323,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-ksa#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0298,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#4",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.8772153153380493,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-021",
+      "category": "multi_doc",
+      "question": "Does Max Advanced roll over unused data?",
+      "market": "UAE",
+      "n_relevant": 6,
+      "retrieved": [
+        {
+          "chunk_id": "faq-postpaid#4",
+          "score": 0.0323,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#3",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0313,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#8",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#3",
+          "score": 0.0298,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#4",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0293,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.029,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.3333333333333333,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.3956869061525522,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-022",
+      "category": "multi_doc",
+      "question": "I just got a new SIM and I'm flying to Bahrain tomorrow. What do I need to do to use data there, and what will it cost?",
+      "market": "KSA",
+      "n_relevant": 5,
+      "retrieved": [
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.0315,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#1",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#0",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0296,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0283,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#3",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#1",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.4,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.36906796772329514,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-030",
+      "category": "near_duplicate",
+      "question": "How much data does Flex Smart give?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "fair-usage-policy#1",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0287,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#4",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 1.0
+    },
+    {
+      "id": "h-031",
+      "category": "near_duplicate",
+      "question": "What's the price of Flex Smart Plus?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.0267,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.0264,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0255,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 1.0
+    },
+    {
+      "id": "h-032",
+      "category": "near_duplicate",
+      "question": "What's the difference between Flex Smart and Flex Smart Plus?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0283,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.026,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#5",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#3",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-033",
+      "category": "near_duplicate",
+      "question": "Is Flex Start enough if I use about 10 GB a month?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0299,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#0",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.027,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#5",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.9639404333166532,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-040",
+      "category": "regional",
+      "question": "How much is Flex Pro?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0311,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-041",
+      "category": "regional",
+      "question": "How much does Max Premium cost per month?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#5",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#1",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.0287,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#4",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#3",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#2",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-042",
+      "category": "regional",
+      "question": "What does an incoming call cost when I'm roaming?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "roaming-policy-uae#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#0",
+          "score": 0.0298,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#5",
+          "score": 0.0285,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0277,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#4",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0268,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-043",
+      "category": "regional",
+      "question": "When does my data roaming get cut off because of spending?",
+      "market": "KSA",
+      "n_relevant": 4,
+      "retrieved": [
+        {
+          "chunk_id": "roaming-policy-ksa#5",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.032,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0304,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0295,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#4",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#3",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.8,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-050",
+      "category": "price_history",
+      "question": "How much is Flex Smart now? I remember it being 59 SAR.",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-ksa#0",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.027,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-ksa#0",
+          "score": 0.027,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714574,
+      "distractor": 1.0
+    },
+    {
+      "id": "h-051",
+      "category": "price_history",
+      "question": "What's the current price of Max Advanced?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#0",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-052",
+      "category": "price_history",
+      "question": "How much is DataGo 60?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0311,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-uae#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#4",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#7",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-social-pack-uae#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-060",
+      "category": "unlimited_fair_usage",
+      "question": "Is Flex Unlimited really unlimited?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#4",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#1",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-061",
+      "category": "unlimited_fair_usage",
+      "question": "My internet got really slow on Max Elite after a heavy month. Why?",
+      "market": "UAE",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.0308,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#7",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#4",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#6",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#0",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0261,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.6713860725233042,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-062",
+      "category": "unlimited_fair_usage",
+      "question": "Can I use unlimited hotspot on Max Premium?",
+      "market": "KSA",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.032,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#3",
+          "score": 0.0291,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.6,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-063",
+      "category": "unlimited_fair_usage",
+      "question": "Does video quality drop once I pass the limit on an unlimited plan?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "fair-usage-policy#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#4",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#1",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#2",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#0",
+          "score": 0.0295,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0271,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#5",
+          "score": 0.0252,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-070",
+      "category": "discontinued",
+      "question": "I'd like to sign up for the Social Pack.",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-social-pack-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#3",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#0",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-071",
+      "category": "discontinued",
+      "question": "What's the cheapest prepaid plan I can buy?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "refunds-cancellation#1",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#4",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#6",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#2",
+          "score": 0.0305,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#2",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#0",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#1",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#3",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.0265,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "distractor": 1.0
+    },
+    {
+      "id": "h-080",
+      "category": "superseded_policy",
+      "question": "How much is pay-as-you-go roaming data in the GCC?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#1",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0273,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-081",
+      "category": "superseded_policy",
+      "question": "How much data does the GCC Day Pass include?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0323,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#1",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#4",
+          "score": 0.0275,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-ksa#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#6",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-ksa#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-082",
+      "category": "superseded_policy",
+      "question": "Roaming outside the GCC is 75 SAR per 100 MB, right?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#1",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#3",
+          "score": 0.0305,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#4",
+          "score": 0.0298,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-090",
+      "category": "market_rule",
+      "question": "Is VAT added on top of my postpaid bill?",
+      "market": "KSA",
+      "n_relevant": 4,
+      "retrieved": [
+        {
+          "chunk_id": "faq-postpaid#3",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#7",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#6",
+          "score": 0.0312,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#1",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#7",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#5",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.8,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-091",
+      "category": "market_rule",
+      "question": "Do your plan prices include VAT?",
+      "market": "UAE",
+      "n_relevant": 4,
+      "retrieved": [
+        {
+          "chunk_id": "faq-postpaid#3",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#5",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#7",
+          "score": 0.0317,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0312,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#1",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#1",
+          "score": 0.0277,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#1",
+          "score": 0.0257,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.8,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-100",
+      "category": "buried_fact",
+      "question": "Do you have any discount for elderly customers?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#12",
+          "score": 0.0323,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#3",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#0",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#4",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#2",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#8",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-101",
+      "category": "buried_fact",
+      "question": "How long do I have to dispute a charge on my bill?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "terms-and-conditions#7",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#3",
+          "score": 0.0304,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#1",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.0283,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#2",
+          "score": 0.0281,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#1",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#6",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#5",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-102",
+      "category": "buried_fact",
+      "question": "Can my 16-year-old open their own account?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "terms-and-conditions#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#6",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#3",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#4",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#12",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#5",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#1",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "h-110",
+      "category": "multilingual",
+      "question": "كم سعر باقة الخليج اليومية؟",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "international-calling-uae#1",
+          "score": 0.0164,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#2",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0159,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#4",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#1",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#3",
+          "score": 0.0147,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.0145,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0143,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.3065735963827292,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-001",
+      "category": "paraphrase",
+      "question": "can I use my data in Bahrain?",
+      "market": "UAE",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0313,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#3",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#2",
+          "score": 0.0296,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.0291,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.029,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-social-pack-uae#0",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-uae#0",
+          "score": 0.0267,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0164,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.8854598815714875,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-002",
+      "category": "multilingual",
+      "question": "ما هي مدة صلاحية الرصيد؟",
+      "market": "KSA",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "terms-and-conditions#7",
+          "score": 0.0164,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#3",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#4",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#3",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#2",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#2",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#1",
+          "score": 0.0147,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#5",
+          "score": 0.0145,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#0",
+          "score": 0.0143,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-005",
+      "category": "multi_doc",
+      "question": "Which is the cheapest prepaid plan with at least 20 GB?",
+      "market": "KSA",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-ksa#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0298,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0294,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.819876640193745,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-007",
+      "category": "paraphrase",
+      "question": "My friend says TelcoX roaming in Europe is free. True?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#1",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#1",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#4",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-asia-ksa#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#5",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#3",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.8262346571285599,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-008",
+      "category": "multilingual",
+      "question": "how much is roaming في الإمارات for me?",
+      "market": "KSA",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0309,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0305,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#3",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.0292,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#5",
+          "score": 0.0287,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#1",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 0.7653606369886218,
+      "distractor": 0.0
+    },
+    {
+      "id": "seed-009",
+      "category": "discontinued",
+      "question": "Can I still sign up for Flex Classic?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0304,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0291,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0291,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#8",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#5",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#6",
+          "score": 0.0161,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#3",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-001",
+      "category": "single_fact",
+      "question": "How much is Travel Asia in KSA, and how long does it last?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-asia-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-ksa#0",
+          "score": 0.0302,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0302,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#0",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#0",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0258,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#2",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#5",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-003",
+      "category": "single_fact",
+      "question": "How much does the Travel Asia roaming add-on cost every 14 days in AED?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-asia-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-uae#0",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#3",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#5",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-006",
+      "category": "paraphrase",
+      "question": "If I buy a GCC day pass while I’m in the UAE, how much data do I get for 24 hours and what’s the price?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#2",
+          "score": 0.0323,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.0298,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#1",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#0",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#4",
+          "score": 0.0159,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-010",
+      "category": "paraphrase",
+      "question": "I’m traveling in Europe from the UAE—how much does the roaming add-on cost and how often do I pay for it?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-europe-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#1",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-asia-uae#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-world-uae#0",
+          "score": 0.0302,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#3",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-gcc-uae#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.0295,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.0295,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-uae#0",
+          "score": 0.0285,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-011",
+      "category": "single_fact",
+      "question": "How much does the DataGo 60 plan cost every 30 days in KSA?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-datago-60-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-ksa#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-ksa#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0285,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0285,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-012",
+      "category": "unlimited_fair_usage",
+      "question": "I’m on a prepaid plan in the UAE—how much does the Flex Unlimited plan cost every 28 days, and what’s the data speed limit after the allowance?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-013",
+      "category": "single_fact",
+      "question": "Does my unused main balance expire if my line is still active?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "prepaid-recharge-validity#5",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#4",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#5",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#2",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#8",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#2",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "prepaid-recharge-validity#6",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#3",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "terms-and-conditions#3",
+          "score": 0.0287,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#6",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-014",
+      "category": "paraphrase",
+      "question": "I’m trying to set up my eSIM—how long does activation take, and do I need to provide an ID?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "sim-replacement-esim#2",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#5",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#3",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#2",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#1",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#1",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "sim-replacement-esim#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-id-requirements#5",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "number-porting-ksa#2",
+          "score": 0.0272,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-015",
+      "category": "single_fact",
+      "question": "How much is the Max Elite (KSA) postpaid plan per 30 days?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-max-elite-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-ksa#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-ksa#0",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0262,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-ksa#6",
+          "score": 0.0261,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-017",
+      "category": "paraphrase",
+      "question": "Why can’t I open adult websites on my phone when I’m using mobile data?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "parental-controls#2",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "parental-controls#5",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#0",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#1",
+          "score": 0.0298,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#3",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#4",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#4",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-018",
+      "category": "single_fact",
+      "question": "How much does the DataGo 60 (UAE) data-only plan cost every 30 days?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-150-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-social-pack-uae#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-uae#0",
+          "score": 0.0283,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0278,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-020",
+      "category": "single_fact",
+      "question": "How much full-speed data do I get on my unlimited plan each billing cycle?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "fair-usage-policy#1",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#5",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#4",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "fair-usage-policy#3",
+          "score": 0.0295,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-network-devices#4",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#4",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#3",
+          "score": 0.0269,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-021",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart prepaid plan cost every 28 days in AED?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-uae#0",
+          "score": 0.028,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-023",
+      "category": "single_fact",
+      "question": "If I use data after my bundle runs out, how much does the extra data cost?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#4",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#3",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#2",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#0",
+          "score": 0.0303,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#5",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#1",
+          "score": 0.03,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#2",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0268,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#4",
+          "score": 0.0262,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#5",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-024",
+      "category": "paraphrase",
+      "question": "How much does the Max Elite postpaid plan cost in the UAE, and how often is it billed?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-uae#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#0",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#4",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#5",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#1",
+          "score": 0.0274,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.025,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0154,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-025",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart Plus prepaid plan cost every 28 days in AED?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0312,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-uae#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-uae#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-uae#0",
+          "score": 0.0284,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#5",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0279,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-026",
+      "category": "paraphrase",
+      "question": "What are the ways I can pay my postpaid bill in the UAE?",
+      "market": "UAE",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "postpaid-billing-uae#6",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#2",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#1",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#0",
+          "score": 0.0305,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#4",
+          "score": 0.0304,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#3",
+          "score": 0.0301,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#1",
+          "score": 0.0299,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#8",
+          "score": 0.0296,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "postpaid-billing-uae#0",
+          "score": 0.0293,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#7",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-028",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart Plus prepaid plan cost every 28 days in KSA?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-smart-plus-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-ksa#0",
+          "score": 0.0323,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-ksa#0",
+          "score": 0.0315,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-classic-ksa#0",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-unlimited-ksa#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-ksa#0",
+          "score": 0.0308,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-advanced-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-20-ksa#0",
+          "score": 0.0286,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-premium-ksa#0",
+          "score": 0.0281,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "syn-033",
+      "category": "paraphrase",
+      "question": "I’m traveling in the GCC—how much does the roaming add-on cost per week, and how much roaming data do I get in places like UAE, Bahrain, Kuwait, Oman, or Qatar?",
+      "market": "KSA",
+      "n_relevant": 1,
+      "retrieved": [
+        {
+          "chunk_id": "plan-travel-gcc-ksa#0",
+          "score": 0.0328,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#2",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#1",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#2",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#5",
+          "score": 0.0294,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#3",
+          "score": 0.0292,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#6",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-europe-ksa#0",
+          "score": 0.0289,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-travel-asia-ksa#0",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-roaming#4",
+          "score": 0.0288,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "distractor": 0.0
+    },
+    {
+      "id": "w-001",
+      "category": "paraphrase",
+      "question": "I call my mum in Lahore every week. Is there a cheaper way than paying per minute?",
+      "market": "KSA",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "international-calling-ksa#2",
+          "score": 0.032,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#3",
+          "score": 0.032,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#1",
+          "score": 0.0318,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "out-of-bundle-charges-ksa#1",
+          "score": 0.0313,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "roaming-policy-ksa#3",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#4",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "customer-support-contact#0",
+          "score": 0.0282,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-ksa#5",
+          "score": 0.0149,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "5g-coverage-devices#3",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 0.5,
+      "precision": 0.2,
+      "mrr": 1.0,
+      "ndcg": 0.27541155237618664,
+      "distractor": 0.0
+    },
+    {
+      "id": "w-002",
+      "category": "multi_doc",
+      "question": "If I switch from Flex Smart to Flex Pro in the middle of my cycle, what will I pay?",
+      "market": "UAE",
+      "n_relevant": 3,
+      "retrieved": [
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0325,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#1",
+          "score": 0.032,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-smart-plus-uae#0",
+          "score": 0.0317,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.0315,
+          "grade": 1,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#3",
+          "score": 0.0305,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0268,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "refunds-cancellation#3",
+          "score": 0.0256,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-prepaid#6",
+          "score": 0.0156,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "faq-postpaid#1",
+          "score": 0.0152,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-change-rules#5",
+          "score": 0.0149,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.6,
+      "mrr": 1.0,
+      "ndcg": 0.9871451602176229,
+      "distractor": 1.0
+    },
+    {
+      "id": "w-003",
+      "category": "multi_doc",
+      "question": "Which postpaid plan gives the most minutes for under 200 AED?",
+      "market": "UAE",
+      "n_relevant": 2,
+      "retrieved": [
+        {
+          "chunk_id": "plan-max-premium-uae#0",
+          "score": 0.0325,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "plan-max-advanced-uae#0",
+          "score": 0.0315,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "international-calling-uae#6",
+          "score": 0.031,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-pro-uae#0",
+          "score": 0.0306,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-basic-uae#0",
+          "score": 0.0303,
+          "grade": 2,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-flex-start-uae#0",
+          "score": 0.0297,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-max-elite-uae#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": true
+        },
+        {
+          "chunk_id": "plan-flex-smart-uae#0",
+          "score": 0.029,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "data-rollover#1",
+          "score": 0.0277,
+          "grade": 0,
+          "distractor": false
+        },
+        {
+          "chunk_id": "plan-datago-60-uae#0",
+          "score": 0.0276,
+          "grade": 0,
+          "distractor": false
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.6240505200038378,
+      "distractor": 1.0
+    }
+  ]
+}

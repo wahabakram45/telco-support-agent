@@ -60,7 +60,8 @@ Pydantic comes back throughout the project: request and response models in FastA
 - [x] Record baseline in the results table below (judge-v2, kappa 0.82 vs human labels)
 
 ## Phase 4 — Better retrieval  (week 5)
-- [ ] Lesson [07 — BM25 & hybrid search](learn/07-hybrid-search.md): sparse vs dense, Reciprocal Rank Fusion
+- [x] Lesson [07 — BM25 & hybrid search](learn/07-hybrid-search.md): sparse vs dense, Reciprocal Rank Fusion
+- [x] Build: BM25 from scratch, RRF hybrid, `RETRIEVAL_MODE`. **Measured, not shipped:** fixes exact-term misses (seed-001 Bahrain: refused → answered) but BM25 noise costs as much (seed-005 "20 GB" → DataGo 20; h-012). Revisit hybrid + reranker in lesson 08
 - [ ] Lesson 08 — Rerankers: bi-encoder vs cross-encoder, latency trade-off
 - [ ] Lesson 09 — ➕ Query understanding: query rewriting, metadata filters, multi-turn follow-ups ("and what about roaming?")
 - [ ] Build each one and show its eval delta
@@ -92,7 +93,10 @@ Pydantic comes back throughout the project: request and response models in FastA
 | Version | Recall@5 | MRR | Faithfulness | Answer correctness | Tool-call acc. | p95 latency | Cost / 1k queries |
 |---|---|---|---|---|---|---|---|
 | v0 naive RAG | 0.871 | 0.902 | 0.899 | 0.884 | – | 6.6 s | $0.29 |
-| v1 + hybrid | | | | | – | | |
+| v1 + hybrid (not shipped) | 0.868 | 0.916 | 0.956* | 0.877 | – | 5.1 s* | $0.29 |
 | v2 + reranker | | | | | – | | |
 | v3 + agent | | | | | | | |
 | v4 + fine-tuned embeddings | | | | | | | |
+
+\* Run-to-run noise, not hybrid: same faithfulness prompt, and BM25 adds ~0.04 ms. Compare paired
+runs with `--diff`, not these averages.

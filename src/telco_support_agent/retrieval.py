@@ -67,10 +67,12 @@ def rrf_fuse(rankings: list[list[str]], k: int = 60) -> list[tuple[str, float]]:
     An id missing from a list gets nothing from that list. Returns (id, score) pairs, best
     first; ties keep the order in which ids were first seen (list 0 first, then by rank).
     """
-    # TODO(you) — lesson 07, Task 2. Accumulate scores in a dict, then sort by score.
-    # Hint: enumerate(ranking, start=1) gives ranks from 1; sorted() is stable, so ties keep
-    # insertion order for free.
-    raise NotImplementedError
+    scores: dict[str, float] = {}
+    for ranking in rankings:
+        for rank, item_id in enumerate(ranking, start=1):
+            scores[item_id] = scores.get(item_id, 0.0) + 1 / (k + rank)
+    # sorted() is stable, so equal scores keep first-seen order (dicts preserve insertion order)
+    return sorted(scores.items(), key=lambda pair: -pair[1])
 
 
 class HybridRetriever:

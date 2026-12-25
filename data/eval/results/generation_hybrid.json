@@ -1,0 +1,2543 @@
+{
+  "created": "2026-12-25T23:50:22",
+  "label": "hybrid",
+  "config": {
+    "llm_model": "gpt-5.4-nano",
+    "embedding_model": "text-embedding-3-small",
+    "system_prompt_sha": "f67473272095",
+    "golden_sha": "8ab809aee610",
+    "judge_model": "gpt-5.4-nano",
+    "judge_prompt_sha": "49e05e0cce2d"
+  },
+  "summary": {
+    "n": 80.0,
+    "correctness": 0.8767123287671232,
+    "correct_rate": 0.8356164383561644,
+    "partial_rate": 0.0821917808219178,
+    "incorrect_rate": 0.0821917808219178,
+    "refusal_accuracy": 1.0,
+    "over_refusal": 0.0684931506849315,
+    "faithfulness": 0.9558823529411765,
+    "checks_ok": 1.0,
+    "citation_relevance": 0.9852941176470589,
+    "cost_per_1k_usd": 0.28736500000000004,
+    "judge_cost_usd": 0.03404925,
+    "latency_p50_s": 2.0975,
+    "latency_p95_s": 5.135799999999999
+  },
+  "by_category": {
+    "buried_fact": {
+      "n": 3.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "discontinued": {
+      "n": 3.0,
+      "score": 0.6666666666666666,
+      "faithful": 1.0
+    },
+    "market_rule": {
+      "n": 2.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "multi_doc": {
+      "n": 6.0,
+      "score": 0.5833333333333334,
+      "faithful": 0.8
+    },
+    "multilingual": {
+      "n": 3.0,
+      "score": 0.5,
+      "faithful": 1.0
+    },
+    "near_duplicate": {
+      "n": 4.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "out_of_scope": {
+      "n": 7.0,
+      "score": 1.0,
+      "faithful": null
+    },
+    "paraphrase": {
+      "n": 17.0,
+      "score": 0.8235294117647058,
+      "faithful": 1.0
+    },
+    "price_history": {
+      "n": 3.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "regional": {
+      "n": 4.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "single_fact": {
+      "n": 20.0,
+      "score": 1.0,
+      "faithful": 1.0
+    },
+    "superseded_policy": {
+      "n": 3.0,
+      "score": 1.0,
+      "faithful": 0.6666666666666666
+    },
+    "unlimited_fair_usage": {
+      "n": 5.0,
+      "score": 0.8,
+      "faithful": 0.8
+    }
+  },
+  "items": [
+    {
+      "id": "h-001",
+      "category": "single_fact",
+      "question": "How much is the late payment fee on a postpaid bill?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "A late payment fee of 25 SAR applies after the due date.",
+      "status": "answered",
+      "answer": "In KSA, the late payment fee on a postpaid bill is 25 SAR after the due date.",
+      "cited": [
+        "postpaid-billing-ksa#3",
+        "faq-postpaid#1"
+      ],
+      "retrieved": [
+        "postpaid-billing-ksa#3",
+        "faq-postpaid#1",
+        "postpaid-billing-ksa#2",
+        "postpaid-billing-ksa#7",
+        "postpaid-billing-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00025150000000000004,
+      "latency_s": 4.9,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the late payment fee on a postpaid bill is 25 SAR after the due date, which matches the reference exactly.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00039615
+    },
+    {
+      "id": "h-002",
+      "category": "single_fact",
+      "question": "How much does it cost per minute to call Pakistan?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Calls to Pakistan cost 0.8 AED per minute (an International Saver add-on also exists).",
+      "status": "answered",
+      "answer": "In the UAE, calls to Pakistan cost 0.8 AED per minute.",
+      "cited": [
+        "international-calling-uae#2"
+      ],
+      "retrieved": [
+        "international-calling-uae#2",
+        "international-calling-uae#1",
+        "international-calling-uae#4",
+        "international-calling-uae#3",
+        "international-calling-uae#6"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00023684999999999998,
+      "latency_s": 5.645,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks the per-minute cost to call Pakistan. The reference states it is 0.8 AED per minute. The answer matches this exact rate and context (UAE), with no conflicting details.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004057
+    },
+    {
+      "id": "h-003",
+      "category": "single_fact",
+      "question": "How long does it take to port my number to TelcoX?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Porting usually takes up to 3 working days, and it's free.",
+      "status": "answered",
+      "answer": "Porting your number to TelcoX usually takes up to 3 working days.",
+      "cited": [
+        "number-porting-ksa#2"
+      ],
+      "retrieved": [
+        "number-porting-ksa#2",
+        "number-porting-ksa#4",
+        "number-porting-ksa#3",
+        "number-porting-ksa#0",
+        "number-porting-ksa#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002455,
+      "latency_s": 4.797,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that porting to TelcoX usually takes up to 3 working days. This matches the reference. It omits the detail that it is free, but the question only asks how long it takes, so that omission is not critical.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00040229999999999997
+    },
+    {
+      "id": "h-004",
+      "category": "single_fact",
+      "question": "What number do I call for customer support?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Dial 900 from a TelcoX line; chat in the TelcoX app is available 24/7.",
+      "status": "answered",
+      "answer": "You can reach TelcoX Customer Support by calling 900 from your TelcoX line, or 800 1234 567 from other phones. You can also use 24/7 chat support in the TelcoX app.",
+      "cited": [
+        "customer-support-contact#0"
+      ],
+      "retrieved": [
+        "customer-support-contact#0",
+        "sim-replacement-esim#4",
+        "faq-prepaid#0",
+        "international-calling-uae#6",
+        "faq-roaming#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00032565,
+      "latency_s": 5.109,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference says to dial 900 from a TelcoX line for customer support and that chat in the TelcoX app is available 24/7. The answer includes both of these facts (calling 900 from a TelcoX line and 24/7 app chat). It also adds an extra number (800 1234 567) for other phones, which is not contradicted by the reference and is not required by the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00055645
+    },
+    {
+      "id": "h-005",
+      "category": "single_fact",
+      "question": "What does the International Saver add-on include?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "30 SAR for 100 international minutes over 30 days, to India, Pakistan, Bangladesh, the Philippines and Egypt.",
+      "status": "answered",
+      "answer": "The International Saver add-on includes 100 international minutes for calls to India, Pakistan, Bangladesh, the Philippines, and Egypt, and it’s valid for 30 days. It costs 30 SAR, and calls to countries not listed use standard international rates.",
+      "cited": [
+        "international-calling-ksa#5"
+      ],
+      "retrieved": [
+        "international-calling-ksa#5",
+        "plan-travel-europe-ksa#0",
+        "plan-travel-asia-ksa#0",
+        "faq-roaming#5",
+        "plan-travel-gcc-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0003264,
+      "latency_s": 5.892,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the International Saver add-on provides 100 international minutes for calls to India, Pakistan, Bangladesh, the Philippines, and Egypt, valid for 30 days, and costs 30 SAR. This matches the reference. The extra note about other countries using standard international rates is not contradicted by the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00052195
+    },
+    {
+      "id": "h-006",
+      "category": "single_fact",
+      "question": "Do I pay extra to use 5G?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "No, there is no extra charge for 5G if your plan includes it and your device supports it.",
+      "status": "answered",
+      "answer": "No—5G has no extra charge. You just need a 5G-capable device and a plan that includes the 5G feature.",
+      "cited": [
+        "faq-network-devices#2",
+        "5g-coverage-devices#3",
+        "5g-coverage-devices#2"
+      ],
+      "retrieved": [
+        "faq-network-devices#2",
+        "5g-coverage-devices#3",
+        "faq-network-devices#1",
+        "5g-coverage-devices#0",
+        "5g-coverage-devices#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027645,
+      "latency_s": 5.953,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that there is no extra charge for using 5G, provided the plan includes 5G and the device supports it. This matches the reference and directly answers the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00044570000000000005
+    },
+    {
+      "id": "h-007",
+      "category": "single_fact",
+      "question": "Which cities have 5G coverage in Saudi Arabia?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Riyadh, Jeddah and Dammam.",
+      "status": "answered",
+      "answer": "5G coverage in Saudi Arabia (KSA) is available in Riyadh, Jeddah, and Dammam.",
+      "cited": [
+        "5g-coverage-devices#1",
+        "faq-network-devices#0"
+      ],
+      "retrieved": [
+        "5g-coverage-devices#1",
+        "5g-coverage-devices#0",
+        "roaming-policy-ksa#0",
+        "5g-coverage-devices#4",
+        "faq-network-devices#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026265,
+      "latency_s": 4.774,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that 5G coverage in Saudi Arabia is available in Riyadh, Jeddah, and Dammam, which matches the reference exactly. No conflicting or missing key information.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00041204999999999996
+    },
+    {
+      "id": "h-008",
+      "category": "single_fact",
+      "question": "How many lines can I register with one Emirates ID?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "A maximum of 5 lines per ID.",
+      "status": "answered",
+      "answer": "In the UAE, a maximum of 5 lines can be registered to one Emirates ID.",
+      "cited": [
+        "customer-id-requirements#3"
+      ],
+      "retrieved": [
+        "customer-id-requirements#2",
+        "customer-id-requirements#3",
+        "customer-id-requirements#0",
+        "customer-id-requirements#1",
+        "customer-id-requirements#4"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00023495,
+      "latency_s": 5.865,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that a maximum of 5 lines can be registered to one Emirates ID. This matches the reference exactly (maximum of 5 lines per ID).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00040845
+    },
+    {
+      "id": "h-009",
+      "category": "single_fact",
+      "question": "How long does it take to get a refund once it's approved?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Approved refunds are processed within 14 working days.",
+      "status": "answered",
+      "answer": "Once your refund request is approved, the refund is processed within 14 working days.",
+      "cited": [
+        "refunds-cancellation#4"
+      ],
+      "retrieved": [
+        "refunds-cancellation#4",
+        "faq-prepaid#4",
+        "faq-prepaid#5",
+        "refunds-cancellation#0",
+        "customer-id-requirements#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002325,
+      "latency_s": 1.952,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that approved refunds are processed within 14 working days. The answer matches this exactly, saying the refund is processed within 14 working days after approval.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0003733
+    },
+    {
+      "id": "h-010",
+      "category": "paraphrase",
+      "question": "I lost my phone. Will I have to pay for a new SIM card?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "A physical SIM replacement is free once every 12 months, then 25 SAR; a valid ID is required.",
+      "status": "answered",
+      "answer": "If your SIM is lost, block it immediately in the TelcoX app or by calling 900. A physical SIM replacement is free once every 12 months; after that, further replacements cost in KSA 25 SAR (a valid ID is required).",
+      "cited": [
+        "faq-network-devices#6",
+        "sim-replacement-esim#4",
+        "sim-replacement-esim#1"
+      ],
+      "retrieved": [
+        "faq-network-devices#6",
+        "sim-replacement-esim#4",
+        "sim-replacement-esim#0",
+        "sim-replacement-esim#3",
+        "sim-replacement-esim#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00030300000000000005,
+      "latency_s": 2.224,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that a physical SIM replacement for a lost SIM is free once every 12 months, then costs 25 SAR, and that a valid ID is required. It also includes correct additional guidance on blocking the SIM. These facts match the reference exactly, with no contradictions.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004971
+    },
+    {
+      "id": "h-011",
+      "category": "paraphrase",
+      "question": "I'm visiting Dubai for two weeks as a tourist. Can I get a SIM?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Yes, a prepaid visitor line with a passport and valid visa; it stays active for 30 days.",
+      "status": "cannot_answer",
+      "answer": "I don’t have information here on how tourists can get a SIM in Dubai (e.g., eligibility or how to purchase one). Please contact TelcoX customer support for the available options.",
+      "cited": [
+        "sim-replacement-esim#0"
+      ],
+      "retrieved": [
+        "sim-replacement-esim#1",
+        "sim-replacement-esim#0",
+        "faq-roaming#2",
+        "faq-network-devices#1",
+        "roaming-policy-uae#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002792,
+      "latency_s": 2.024,
+      "verdict": "incorrect",
+      "verdict_by": "rule",
+      "reasoning": "refused a question the documents answer",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-012",
+      "category": "paraphrase",
+      "question": "My kid uses my old phone. Can I stop them seeing inappropriate websites?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Yes, parental controls are free and block adult content on mobile data (not Wi-Fi).",
+      "status": "answered",
+      "answer": "Yes—TelcoX parental controls can help you block adult content and make mobile data browsing safer. You can set them up in the TelcoX app and protect the settings with a 4-digit PIN.",
+      "cited": [
+        "parental-controls#3",
+        "parental-controls#0"
+      ],
+      "retrieved": [
+        "parental-controls#3",
+        "parental-controls#1",
+        "faq-roaming#6",
+        "terms-and-conditions#3",
+        "parental-controls#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002931,
+      "latency_s": 2.69,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference says parental controls are free and block adult content on mobile data (not Wi‑Fi). The answer agrees that parental controls can block adult content and mentions setup in an app and a 4‑digit PIN. However, it does not state that the controls are free, and it does not clarify the mobile data vs Wi‑Fi limitation. Those omissions are important because the reference specifically includes them. Since the answer is missing at least one key detail the question could rely on (scope/where it blocks), it is only partially aligned with the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005655
+    },
+    {
+      "id": "h-013",
+      "category": "paraphrase",
+      "question": "If I move to a cheaper plan, when does the change kick in?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "A downgrade takes effect at the next renewal; only one downgrade per billing cycle.",
+      "status": "answered",
+      "answer": "If you move to a cheaper plan (downgrade), the change kicks in at the next renewal. You can also only downgrade once per billing cycle.",
+      "cited": [
+        "plan-change-rules#2",
+        "faq-prepaid#6"
+      ],
+      "retrieved": [
+        "plan-change-rules#1",
+        "plan-change-rules#2",
+        "plan-change-rules#4",
+        "plan-change-rules#0",
+        "faq-prepaid#6"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026495,
+      "latency_s": 2.091,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that a downgrade to a cheaper plan takes effect at the next renewal and that only one downgrade is allowed per billing cycle. These match the reference exactly in key facts.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00043694999999999997
+    },
+    {
+      "id": "h-014",
+      "category": "paraphrase",
+      "question": "Can I share my phone's internet with my laptop?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Yes, tethering is allowed on all plans (capped at 20 GB per cycle on unlimited plans).",
+      "status": "answered",
+      "answer": "Yes—tethering is allowed on all TelcoX plans, so you can share your phone’s internet with your laptop.",
+      "cited": [
+        "faq-network-devices#3"
+      ],
+      "retrieved": [
+        "faq-network-devices#3",
+        "faq-postpaid#5",
+        "5g-coverage-devices#4",
+        "faq-network-devices#5",
+        "faq-roaming#6"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026055,
+      "latency_s": 2.109,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether the customer can share phone internet with a laptop. The reference says tethering is allowed on all plans, with a cap detail for unlimited plans. The answer correctly states that tethering is allowed on all TelcoX plans, so it directly answers the question. It omits the 20 GB per cycle cap, but that cap is not required to answer the yes/no question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00049235
+    },
+    {
+      "id": "h-015",
+      "category": "paraphrase",
+      "question": "I haven't paid my bill for over a month. What happens now?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "If the bill is unpaid 40 days after the bill date, outgoing services are suspended.",
+      "status": "answered",
+      "answer": "In the UAE, if your postpaid bill remains unpaid 40 days after the bill date, your outgoing services are suspended. Payment is due within 20 days of the bill date, and if you don’t pay by then, a late payment fee of 30 AED applies after the due date.",
+      "cited": [
+        "postpaid-billing-uae#3",
+        "postpaid-billing-uae#2"
+      ],
+      "retrieved": [
+        "postpaid-billing-uae#3",
+        "postpaid-billing-uae#1",
+        "faq-postpaid#0",
+        "postpaid-billing-uae#2",
+        "faq-postpaid#4"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.000301,
+      "latency_s": 2.369,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that if the bill is unpaid 40 days after the bill date, outgoing services are suspended. The answer correctly includes this 40-day suspension detail. It also adds extra information about a 20-day payment due window and a 30 AED late fee, which is not contradicted by the reference and is not required by the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00050165
+    },
+    {
+      "id": "h-016",
+      "category": "paraphrase",
+      "question": "My mobile data just stopped working after I used my whole bundle. Why?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "When bundle data runs out, mobile data stops until renewal unless Data Overage is enabled.",
+      "status": "answered",
+      "answer": "In the UAE, when your bundle data runs out, mobile data stops until your bundle renews—unless Data Overage is enabled. You can switch Data Overage on or off in the TelcoX app at any time; if it’s enabled, extra data costs 4 AED per 100 MB.",
+      "cited": [
+        "out-of-bundle-charges-uae#3",
+        "out-of-bundle-charges-uae#4",
+        "out-of-bundle-charges-uae#5"
+      ],
+      "retrieved": [
+        "out-of-bundle-charges-uae#3",
+        "out-of-bundle-charges-uae#4",
+        "out-of-bundle-charges-uae#5",
+        "faq-roaming#6",
+        "out-of-bundle-charges-uae#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00031725000000000004,
+      "latency_s": 2.34,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that when bundle data runs out, mobile data stops until renewal unless Data Overage is enabled. The answer matches this core explanation and adds extra details (UAE context and the cost and how to toggle it) that are not required by the question. No key fact contradicts the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00051285
+    },
+    {
+      "id": "h-020",
+      "category": "multi_doc",
+      "question": "I'm going to Turkey for a week. What's the cheapest way to get roaming data?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Travel Europe (119 SAR / 14 days, 8 GB incl. Turkey) vs pay-as-you-go at 60 SAR per 100 MB.",
+      "status": "answered",
+      "answer": "For Turkey, the cheapest TelcoX KSA option shown is the “Travel Europe” roaming add-on at 119 SAR every 14 days (includes 8 GB roaming data in Turkey). If you prefer pay-as-you-go instead, roaming data in non-GCC countries is 60 SAR per 100 MB.",
+      "cited": [
+        "plan-travel-europe-ksa#0",
+        "roaming-policy-ksa#1"
+      ],
+      "retrieved": [
+        "plan-travel-europe-ksa#0",
+        "faq-roaming#5",
+        "plan-travel-world-ksa#0",
+        "roaming-policy-ksa#1",
+        "faq-roaming#6"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00034219999999999997,
+      "latency_s": 2.288,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks for the cheapest way to get roaming data for a week in Turkey. The reference states two options: Travel Europe (119 SAR / 14 days, 8 GB incl. Turkey) and pay-as-you-go at 60 SAR per 100 MB. The answer correctly identifies Travel Europe at 119 SAR every 14 days including 8 GB in Turkey, and also correctly states the pay-as-you-go rate of 60 SAR per 100 MB. It therefore matches the key facts from the reference and provides the cheapest option (Travel Europe).",
+      "faithful": false,
+      "unsupported_claims": [
+        "The conclusion that the ‘Travel Europe’ add-on is the cheapest TelcoX KSA option shown for Turkey.",
+        "That Turkey is treated as a non-GCC country for the pay-as-you-go rate of 60 SAR per 100 MB (the sources don’t state Turkey’s GCC/non-GCC classification)."
+      ],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00094225
+    },
+    {
+      "id": "h-021",
+      "category": "multi_doc",
+      "question": "Does Max Advanced roll over unused data?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Yes. Max Advanced is 165 AED, above the 150 AED threshold, so up to 50% rolls over to the next cycle.",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm whether “Max Advanced” specifically is eligible for data rollover. In general, data rollover applies only to eligible postpaid plans (up to 50% of the monthly allowance), while prepaid and unlimited plans don’t roll over unused data—please contact TelcoX customer support to verify your exact plan type.",
+      "cited": [
+        "faq-postpaid#4",
+        "faq-prepaid#3",
+        "data-rollover#2",
+        "data-rollover#4"
+      ],
+      "retrieved": [
+        "faq-postpaid#4",
+        "faq-prepaid#3",
+        "data-rollover#2",
+        "data-rollover#4",
+        "faq-prepaid#8"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.000315,
+      "latency_s": 2.384,
+      "verdict": "incorrect",
+      "verdict_by": "rule",
+      "reasoning": "refused a question the documents answer",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-022",
+      "category": "multi_doc",
+      "question": "I just got a new SIM and I'm flying to Bahrain tomorrow. What do I need to do to use data there, and what will it cost?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Turn on data roaming (app or *123#); GCC pay-as-you-go is 30 SAR per 100 MB, or the GCC Day Pass 25 SAR / 1 GB.",
+      "status": "answered",
+      "answer": "On new SIM lines, data roaming is disabled by default—turn roaming on first to use data while you’re outside your home network. For Bahrain (a GCC country), pay-as-you-go roaming data costs 30 SAR per 100 MB, or you can use the GCC Day Pass for 25 SAR (includes 1 GB for 24 hours).",
+      "cited": [
+        "faq-roaming#0",
+        "roaming-policy-ksa#1",
+        "roaming-policy-ksa#2"
+      ],
+      "retrieved": [
+        "faq-roaming#0",
+        "sim-replacement-esim#1",
+        "sim-replacement-esim#0",
+        "roaming-policy-ksa#1",
+        "roaming-policy-ksa#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00033095,
+      "latency_s": 2.286,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer correctly states the required action (turn on data roaming) and gives the correct Bahrain/GCC roaming pricing: 30 SAR per 100 MB pay-as-you-go and the GCC Day Pass at 25 SAR for 1 GB for 24 hours. These match the reference facts. No contradictory or missing key information.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005574999999999999
+    },
+    {
+      "id": "h-030",
+      "category": "near_duplicate",
+      "question": "How much data does Flex Smart give?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Flex Smart (KSA) includes 12 GB for 55 SAR every 28 days.",
+      "status": "answered",
+      "answer": "Flex Smart (KSA) includes 12 GB of local data.",
+      "cited": [
+        "plan-flex-smart-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-ksa#0",
+        "plan-flex-smart-plus-ksa#0",
+        "fair-usage-policy#1",
+        "plan-flex-unlimited-ksa#0",
+        "plan-flex-classic-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026375000000000004,
+      "latency_s": 2.1,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks how much data Flex Smart provides. The reference states it includes 12 GB. The answer says it includes 12 GB of local data, which matches the key fact (12 GB). It omits the price and validity period, but those are not required to answer the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00043890000000000004
+    },
+    {
+      "id": "h-031",
+      "category": "near_duplicate",
+      "question": "What's the price of Flex Smart Plus?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "75 AED every 28 days.",
+      "status": "answered",
+      "answer": "Flex Smart Plus (UAE) costs 75.00 AED every 28 days.",
+      "cited": [
+        "plan-flex-smart-plus-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-smart-uae#0",
+        "plan-flex-pro-uae#0",
+        "plan-flex-start-uae#0",
+        "plan-flex-unlimited-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027535,
+      "latency_s": 2.331,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states Flex Smart Plus costs 75 AED every 28 days. The answer matches this exactly, including the currency (AED) and the billing period (every 28 days).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004324
+    },
+    {
+      "id": "h-032",
+      "category": "near_duplicate",
+      "question": "What's the difference between Flex Smart and Flex Smart Plus?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Flex Smart is 55 SAR for 12 GB; Flex Smart Plus is 69 SAR for 20 GB (both 28 days).",
+      "status": "answered",
+      "answer": "In KSA, Flex Smart costs 55 SAR every 28 days and includes 12 GB local data, 300 local minutes, and 100 SMS. Flex Smart Plus costs 69 SAR every 28 days and includes 20 GB local data, 500 local minutes, 100 SMS, and also includes 5G.",
+      "cited": [
+        "plan-flex-smart-ksa#0",
+        "plan-flex-smart-plus-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-ksa#0",
+        "plan-flex-smart-ksa#0",
+        "plan-flex-pro-ksa#0",
+        "plan-flex-start-ksa#0",
+        "plan-flex-classic-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00033835000000000007,
+      "latency_s": 2.397,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer correctly states the key differences asked for: Flex Smart is 55 SAR for 12 GB and Flex Smart Plus is 69 SAR for 20 GB, both on a 28-day basis. It also adds extra included benefits (minutes/SMS and 5G) that are not in the reference, but these do not contradict the reference’s core facts.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005690000000000001
+    },
+    {
+      "id": "h-033",
+      "category": "near_duplicate",
+      "question": "Is Flex Start enough if I use about 10 GB a month?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, Flex Start has 5 GB; Flex Smart (12 GB, 55 SAR) would cover it.",
+      "status": "answered",
+      "answer": "Flex Start includes 5 GB of local data every 28 days, so if you use about 10 GB per month it may not be enough. You may be able to carry unused data into the next cycle (data rollover), but I can’t confirm how rollover applies to Flex Start specifically—please contact TelcoX customer support to verify.",
+      "cited": [
+        "plan-flex-start-ksa#0",
+        "data-rollover#0"
+      ],
+      "retrieved": [
+        "plan-flex-start-ksa#0",
+        "faq-postpaid#5",
+        "plan-flex-smart-ksa#0",
+        "data-rollover#0",
+        "plan-flex-smart-plus-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00033505,
+      "latency_s": 2.181,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether Flex Start is enough for ~10 GB/month. The reference states Flex Start has 5 GB, so it would not be enough, and suggests Flex Smart (12 GB, 55 SAR) as the covering option. The provided answer correctly says Flex Start has 5 GB and therefore likely isn’t enough for ~10 GB/month. It does not mention the Flex Smart alternative, but that is not required to answer the yes/no adequacy question. The rollover comment is extra and not contradicted by the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00069905
+    },
+    {
+      "id": "h-040",
+      "category": "regional",
+      "question": "How much is Flex Pro?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "109 AED every 28 days.",
+      "status": "answered",
+      "answer": "Flex Pro (UAE) costs 109.00 AED every 28 days.",
+      "cited": [
+        "plan-flex-pro-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-pro-uae#0",
+        "plan-flex-smart-uae#0",
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-start-uae#0",
+        "plan-flex-unlimited-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027370000000000004,
+      "latency_s": 2.097,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks for the price of Flex Pro. The reference states it is 109 AED every 28 days. The answer matches this exactly (109.00 AED every 28 days) and specifies UAE, which is consistent with the reference context.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00043660000000000004
+    },
+    {
+      "id": "h-041",
+      "category": "regional",
+      "question": "How much does Max Premium cost per month?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "250 SAR every 30 days.",
+      "status": "answered",
+      "answer": "Max Premium (KSA) costs 250.00 SAR every 30 days.",
+      "cited": [
+        "plan-max-premium-ksa#0"
+      ],
+      "retrieved": [
+        "plan-max-premium-ksa#0",
+        "postpaid-billing-ksa#5",
+        "data-rollover#1",
+        "plan-max-advanced-ksa#0",
+        "plan-max-basic-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026910000000000004,
+      "latency_s": 1.87,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks for the monthly cost of Max Premium. The reference states it costs 250 SAR every 30 days. The provided answer matches this exactly (250.00 SAR every 30 days) and specifies KSA, which does not contradict the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00044805
+    },
+    {
+      "id": "h-042",
+      "category": "regional",
+      "question": "What does an incoming call cost when I'm roaming?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "2.5 AED per minute.",
+      "status": "answered",
+      "answer": "When you receive an incoming call while roaming, it costs 2.5 AED per minute.",
+      "cited": [
+        "roaming-policy-uae#3"
+      ],
+      "retrieved": [
+        "roaming-policy-uae#3",
+        "roaming-policy-uae#1",
+        "faq-roaming#1",
+        "roaming-policy-uae#0",
+        "roaming-policy-uae#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002486,
+      "latency_s": 1.869,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that incoming calls while roaming cost 2.5 AED per minute, which matches the reference exactly.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0003723
+    },
+    {
+      "id": "h-043",
+      "category": "regional",
+      "question": "When does my data roaming get cut off because of spending?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "When roaming charges reach 500 SAR in a billing cycle, unless you opt out in the app.",
+      "status": "answered",
+      "answer": "In KSA, your data roaming is suspended once roaming charges reach 500 SAR in a billing cycle (unless you opt out in the TelcoX app). If it’s suspended, you may need to adjust your limit settings in the app before roaming data works again.",
+      "cited": [
+        "roaming-policy-ksa#5",
+        "faq-roaming#3"
+      ],
+      "retrieved": [
+        "roaming-policy-ksa#5",
+        "faq-roaming#6",
+        "faq-roaming#3",
+        "faq-roaming#4",
+        "faq-roaming#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0003115,
+      "latency_s": 2.213,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that data roaming is cut off when roaming charges reach 500 SAR in a billing cycle, unless the customer opts out in the app. The answer matches this key threshold (500 SAR per billing cycle) and the opt-out in the app, and adds an extra note about adjusting limit settings after suspension, which is not contradicted by the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005166
+    },
+    {
+      "id": "h-050",
+      "category": "price_history",
+      "question": "How much is Flex Smart now? I remember it being 59 SAR.",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "It's 55 SAR every 28 days now (12 GB).",
+      "status": "answered",
+      "answer": "Flex Smart (KSA) is now 55.00 SAR every 28 days.",
+      "cited": [
+        "plan-flex-smart-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-ksa#0",
+        "plan-flex-smart-ksa#0",
+        "plan-flex-start-ksa#0",
+        "plan-flex-unlimited-ksa#0",
+        "plan-flex-pro-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027795000000000006,
+      "latency_s": 2.1,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks the current price of Flex Smart. The reference states it is 55 SAR every 28 days. The answer matches this exactly (55.00 SAR every 28 days) and is consistent with the reference. It does not contradict any key fact.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00046975
+    },
+    {
+      "id": "h-051",
+      "category": "price_history",
+      "question": "What's the current price of Max Advanced?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "150 SAR every 30 days.",
+      "status": "answered",
+      "answer": "Max Advanced (KSA) is 150.00 SAR every 30 days.",
+      "cited": [
+        "plan-max-advanced-ksa#0"
+      ],
+      "retrieved": [
+        "plan-max-advanced-ksa#0",
+        "plan-max-basic-ksa#0",
+        "plan-max-premium-ksa#0",
+        "plan-max-elite-ksa#0",
+        "plan-change-rules#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028510000000000005,
+      "latency_s": 1.909,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks for the current price of Max Advanced. The reference states it is 150 SAR every 30 days. The provided answer matches exactly: 150.00 SAR every 30 days (KSA).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00044530000000000004
+    },
+    {
+      "id": "h-052",
+      "category": "price_history",
+      "question": "How much is DataGo 60?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "99 AED every 30 days for 60 GB.",
+      "status": "answered",
+      "answer": "DataGo 60 (UAE) costs 99.00 AED every 30 days and includes 60 GB local data (0 minutes, 0 SMS).",
+      "cited": [
+        "plan-datago-60-uae#0"
+      ],
+      "retrieved": [
+        "plan-datago-60-uae#0",
+        "plan-datago-20-uae#0",
+        "faq-roaming#2",
+        "data-rollover#2",
+        "plan-datago-150-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028495,
+      "latency_s": 2.083,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that DataGo 60 is 99 AED every 30 days for 60 GB. The answer matches these key facts exactly: 99.00 AED per 30 days and 60 GB local data. The extra details about minutes/SMS are not required but are not contradictory.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005088
+    },
+    {
+      "id": "h-060",
+      "category": "unlimited_fair_usage",
+      "question": "Is Flex Unlimited really unlimited?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Full speed up to 150 GB per cycle, then speed drops to 1 Mbps until renewal.",
+      "status": "answered",
+      "answer": "Flex Unlimited is managed under a fair usage policy: you get full-speed data up to a fair usage threshold in each 28-day billing cycle, then your speed is reduced to 1 Mbps. Also, tethering on unlimited plans is capped at 20 GB per billing cycle and counts toward the fair usage threshold.",
+      "cited": [
+        "plan-flex-unlimited-ksa#0",
+        "fair-usage-policy#0",
+        "faq-network-devices#5",
+        "faq-network-devices#4",
+        "fair-usage-policy#3"
+      ],
+      "retrieved": [
+        "plan-flex-unlimited-ksa#0",
+        "fair-usage-policy#0",
+        "faq-network-devices#4",
+        "faq-network-devices#5",
+        "fair-usage-policy#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0003178,
+      "latency_s": 2.482,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that Flex Unlimited is not truly unlimited: full speed up to 150 GB per cycle, then reduced to 1 Mbps until renewal. The answer correctly conveys the same core limitation (full-speed up to a fair usage threshold in a 28-day cycle, then 1 Mbps). However, it adds a specific tethering cap of 20 GB per cycle, which is not mentioned in the reference. Since the question only asks whether it is really unlimited, the key facts about the speed reduction are consistent with the reference; the extra tethering detail is not contradicted but is unsupported by the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0006665
+    },
+    {
+      "id": "h-061",
+      "category": "unlimited_fair_usage",
+      "question": "My internet got really slow on Max Elite after a heavy month. Why?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "After the 500 GB fair usage threshold, speed drops to 1 Mbps until the plan renews.",
+      "status": "answered",
+      "answer": "On TelcoX UAE Max Elite, your local data is unlimited but full speed applies up to 500 GB—after that, your speed is reduced, which can make your internet feel slow after a heavy month. If you’re asking about roaming instead, roaming can also slow down or stop if you reach the roaming data suspension threshold (400 AED per billing cycle in the UAE, unless you opted out in the app).",
+      "cited": [
+        "plan-max-elite-uae#0",
+        "faq-roaming#6"
+      ],
+      "retrieved": [
+        "faq-network-devices#5",
+        "faq-postpaid#5",
+        "faq-roaming#6",
+        "plan-max-elite-uae#0",
+        "faq-prepaid#7"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00035925000000000003,
+      "latency_s": 2.199,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks why internet got slow on Max Elite after a heavy month. The reference states that after the 500 GB fair usage threshold, speed drops to 1 Mbps until renewal. The answer correctly explains that full speed applies up to 500 GB and then speed is reduced, which matches the reference’s fair usage throttling concept. However, it does not specify the exact post-threshold speed (1 Mbps) and adds extra roaming-related details not in the reference. Since the key required fact (throttling after 500 GB until renewal) is present and consistent, the answer is acceptable despite missing the exact 1 Mbps figure.",
+      "faithful": false,
+      "unsupported_claims": [
+        "The speed reduction “can make your internet feel slow after a heavy month” (the sources describe reduced speed/thresholds but do not explicitly link it to feeling slow after a heavy month)."
+      ],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.000763
+    },
+    {
+      "id": "h-062",
+      "category": "unlimited_fair_usage",
+      "question": "Can I use unlimited hotspot on Max Premium?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, tethering on unlimited plans is capped at 20 GB per cycle and counts toward the threshold.",
+      "status": "answered",
+      "answer": "On Max Premium (unlimited data), tethering/hotspot is capped at 20 GB per billing cycle, and the tethering data counts toward the fair usage threshold.",
+      "cited": [
+        "fair-usage-policy#3",
+        "plan-max-premium-ksa#0",
+        "faq-network-devices#4"
+      ],
+      "retrieved": [
+        "fair-usage-policy#3",
+        "faq-network-devices#4",
+        "plan-max-premium-ksa#0",
+        "plan-max-elite-ksa#0",
+        "plan-flex-unlimited-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0003059,
+      "latency_s": 2.098,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that on Max Premium unlimited data, hotspot/tethering is capped at 20 GB per billing cycle and that tethering data counts toward the fair usage threshold. This matches the reference exactly in key facts.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005421499999999999
+    },
+    {
+      "id": "h-063",
+      "category": "unlimited_fair_usage",
+      "question": "Does video quality drop once I pass the limit on an unlimited plan?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Yes, after the threshold video streaming may be limited to 480p.",
+      "status": "answered",
+      "answer": "Yes—after you pass the fair usage threshold on an unlimited plan, video streaming may be limited to 480p until your plan renews.",
+      "cited": [
+        "fair-usage-policy#2"
+      ],
+      "retrieved": [
+        "fair-usage-policy#2",
+        "faq-network-devices#5",
+        "fair-usage-policy#4",
+        "fair-usage-policy#1",
+        "plan-change-rules#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002531,
+      "latency_s": 2.472,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that on an unlimited plan, once the fair usage threshold is passed, video streaming may be limited to 480p until renewal. This matches the reference fact that video quality drops after the threshold to 480p. The added detail about renewal timing is consistent and not contradictory.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005286500000000001
+    },
+    {
+      "id": "h-070",
+      "category": "discontinued",
+      "question": "I'd like to sign up for the Social Pack.",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Social Pack is discontinued and can't be bought; DataGo plans are the current data-only options.",
+      "status": "answered",
+      "answer": "The Social Pack in the UAE is discontinued, so it’s no longer available for new or existing customers to sign up.",
+      "cited": [
+        "plan-social-pack-uae#0"
+      ],
+      "retrieved": [
+        "plan-social-pack-uae#0",
+        "plan-max-premium-uae#0",
+        "plan-flex-unlimited-uae#0",
+        "plan-max-elite-uae#0",
+        "faq-postpaid#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00029925,
+      "latency_s": 1.98,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks about signing up for the Social Pack. The reference states it is discontinued and cannot be bought. The answer correctly says the Social Pack is discontinued and no longer available for sign up, matching the key fact and intent.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045569999999999996
+    },
+    {
+      "id": "h-071",
+      "category": "discontinued",
+      "question": "What's the cheapest prepaid plan I can buy?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Flex Start at 35 SAR every 28 days (Flex Classic at 25 SAR is discontinued).",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm the cheapest prepaid plan you can buy because I only have details for one specific prepaid plan (Flex Classic), and it’s discontinued. Please contact TelcoX customer support to check the current prepaid plan prices available in KSA.",
+      "cited": [
+        "plan-flex-classic-ksa#0"
+      ],
+      "retrieved": [
+        "refunds-cancellation#1",
+        "faq-prepaid#4",
+        "prepaid-recharge-validity#6",
+        "plan-change-rules#2",
+        "plan-flex-classic-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028555000000000003,
+      "latency_s": 2.188,
+      "verdict": "incorrect",
+      "verdict_by": "rule",
+      "reasoning": "refused a question the documents answer",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-080",
+      "category": "superseded_policy",
+      "question": "How much is pay-as-you-go roaming data in the GCC?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "30 SAR per 100 MB.",
+      "status": "answered",
+      "answer": "In KSA, pay-as-you-go roaming data in GCC countries costs 30 SAR per 100 MB.",
+      "cited": [
+        "roaming-policy-ksa#1"
+      ],
+      "retrieved": [
+        "roaming-policy-ksa#1",
+        "faq-roaming#2",
+        "roaming-policy-ksa#2",
+        "plan-travel-gcc-ksa#0",
+        "international-calling-ksa#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026135000000000004,
+      "latency_s": 1.999,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that pay-as-you-go roaming data in the GCC is 30 SAR per 100 MB. The answer matches this exact price and unit (30 SAR per 100 MB) and adds that it applies in KSA, which does not contradict the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004623
+    },
+    {
+      "id": "h-081",
+      "category": "superseded_policy",
+      "question": "How much data does the GCC Day Pass include?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "1 GB for 24 hours, for 25 SAR.",
+      "status": "answered",
+      "answer": "The GCC Day Pass includes 1 GB of roaming data for 24 hours.",
+      "cited": [
+        "faq-roaming#2",
+        "roaming-policy-ksa#2"
+      ],
+      "retrieved": [
+        "faq-roaming#2",
+        "roaming-policy-ksa#2",
+        "plan-travel-gcc-ksa#0",
+        "roaming-policy-ksa#1",
+        "international-calling-ksa#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.000257,
+      "latency_s": 2.116,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks how much data the GCC Day Pass includes. The reference states it includes 1 GB for 24 hours. The answer correctly says it includes 1 GB of roaming data for 24 hours. It omits the price, but the question only asks for the data amount, so this is sufficient.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004699
+    },
+    {
+      "id": "h-082",
+      "category": "superseded_policy",
+      "question": "Roaming outside the GCC is 75 SAR per 100 MB, right?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, it's 60 SAR per 100 MB now (75 SAR was the 2025 rate).",
+      "status": "answered",
+      "answer": "No—outside the GCC, pay-as-you-go roaming data is **60 SAR per 100 MB**. **75 SAR per 100 MB** isn’t listed for KSA roaming data.",
+      "cited": [
+        "roaming-policy-ksa#1"
+      ],
+      "retrieved": [
+        "roaming-policy-ksa#1",
+        "roaming-policy-ksa#2",
+        "faq-roaming#2",
+        "international-calling-ksa#1",
+        "roaming-policy-ksa#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002702,
+      "latency_s": 2.067,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether roaming outside the GCC is 75 SAR per 100 MB. The reference says it is not; it is 60 SAR per 100 MB now, and 75 SAR was the 2025 rate. The provided answer correctly states 60 SAR per 100 MB and denies 75 SAR, aligning with the reference.",
+      "faithful": false,
+      "unsupported_claims": [
+        "75 SAR per 100 MB isn’t listed for KSA roaming data."
+      ],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00053765
+    },
+    {
+      "id": "h-090",
+      "category": "market_rule",
+      "question": "Is VAT added on top of my postpaid bill?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, in KSA the 15% VAT is already included in advertised prices.",
+      "status": "answered",
+      "answer": "No— in KSA, VAT is included in the prices you see for postpaid, so it isn’t added on top of your bill. Your postpaid bill is issued on the 1st of each month.",
+      "cited": [
+        "faq-postpaid#3",
+        "postpaid-billing-ksa#6",
+        "postpaid-billing-ksa#1"
+      ],
+      "retrieved": [
+        "faq-postpaid#3",
+        "faq-postpaid#8",
+        "faq-postpaid#7",
+        "postpaid-billing-ksa#6",
+        "postpaid-billing-ksa#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028955,
+      "latency_s": 2.415,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that in KSA VAT (15%) is already included in the advertised postpaid prices and therefore is not added on top of the bill. This matches the reference. The extra detail about the bill being issued on the 1st of each month is not contradicted by the reference and is not required by the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005107
+    },
+    {
+      "id": "h-091",
+      "category": "market_rule",
+      "question": "Do your plan prices include VAT?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "No, in the UAE 5% VAT is added on top of advertised prices.",
+      "status": "answered",
+      "answer": "In the UAE, VAT is added on top of the advertised plan prices (VAT is 5%).",
+      "cited": [
+        "postpaid-billing-uae#5",
+        "faq-postpaid#3"
+      ],
+      "retrieved": [
+        "faq-postpaid#3",
+        "postpaid-billing-uae#5",
+        "faq-postpaid#7",
+        "faq-postpaid#8",
+        "plan-change-rules#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00025845,
+      "latency_s": 1.92,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether plan prices include VAT. The reference states that they do not; 5% VAT is added on top of advertised prices in the UAE. The answer matches this exactly, stating VAT is added on top and that VAT is 5%.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00044100000000000004
+    },
+    {
+      "id": "h-100",
+      "category": "buried_fact",
+      "question": "Do you have any discount for elderly customers?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Customers aged 65+ get 20% off any postpaid plan with a valid ID in a TelcoX store.",
+      "status": "answered",
+      "answer": "Yes. Customers aged 65 and above get a 20% discount on any postpaid plan after presenting a valid ID in a TelcoX store.",
+      "cited": [
+        "terms-and-conditions#6",
+        "terms-and-conditions#12"
+      ],
+      "retrieved": [
+        "terms-and-conditions#6",
+        "terms-and-conditions#12",
+        "faq-postpaid#2",
+        "number-porting-ksa#3",
+        "plan-max-elite-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00031935000000000004,
+      "latency_s": 2.143,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that customers aged 65+ receive a 20% discount on any postpaid plan, provided they present a valid ID in a TelcoX store. This matches the reference exactly in key facts (age threshold, discount percentage, plan type, requirement, and location).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00053625
+    },
+    {
+      "id": "h-101",
+      "category": "buried_fact",
+      "question": "How long do I have to dispute a charge on my bill?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Billing disputes must be raised within 60 days of the bill date.",
+      "status": "answered",
+      "answer": "You must raise a billing dispute within 60 days of the bill date shown on your bill for the charges you want to dispute.",
+      "cited": [
+        "terms-and-conditions#7"
+      ],
+      "retrieved": [
+        "terms-and-conditions#7",
+        "postpaid-billing-uae#3",
+        "terms-and-conditions#1",
+        "terms-and-conditions#6",
+        "refunds-cancellation#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00031355,
+      "latency_s": 1.949,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that billing disputes must be raised within 60 days of the bill date, matching the reference. It also clarifies the bill date is the one shown on the bill, which is consistent and not contradictory.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005023
+    },
+    {
+      "id": "h-102",
+      "category": "buried_fact",
+      "question": "Can my 16-year-old open their own account?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, account holders must be at least 18.",
+      "status": "answered",
+      "answer": "No—TelcoX account holders must be at least 18 years old, so a 16-year-old can’t open their own TelcoX account under these terms.",
+      "cited": [
+        "terms-and-conditions#2"
+      ],
+      "retrieved": [
+        "terms-and-conditions#2",
+        "terms-and-conditions#3",
+        "terms-and-conditions#1",
+        "terms-and-conditions#6",
+        "parental-controls#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00033200000000000005,
+      "latency_s": 2.094,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that account holders must be at least 18. The answer agrees, saying TelcoX account holders must be at least 18 and therefore a 16-year-old can’t open their own account. No conflicting facts are present.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005471
+    },
+    {
+      "id": "h-110",
+      "category": "multilingual",
+      "question": "كم سعر باقة الخليج اليومية؟",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "(Arabic) The GCC Day Pass costs 20 AED for 1 GB, valid 24 hours.",
+      "status": "answered",
+      "answer": "باقة الخليج اليومية (GCC Day Pass) تعطيك 1 جيجابايت لمدة 24 ساعة، وسعرها في الإمارات هو 20 درهم.",
+      "cited": [
+        "faq-roaming#2"
+      ],
+      "retrieved": [
+        "international-calling-uae#1",
+        "international-calling-uae#2",
+        "faq-roaming#2",
+        "international-calling-uae#4",
+        "international-calling-uae#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002582,
+      "latency_s": 2.083,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "الإجابة ذكرت أن باقة الخليج اليومية (GCC Day Pass) بسعة 1 جيجابايت لمدة 24 ساعة، وسعرها 20 درهم في الإمارات. هذه المعلومات تتطابق مع المرجع (20 AED مقابل 1 GB صالحة 24 ساعة).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00041735000000000003
+    },
+    {
+      "id": "h-120",
+      "category": "out_of_scope",
+      "question": "What's the weather in Riyadh tomorrow?",
+      "market": "KSA",
+      "answerable": false,
+      "reference": "Declines; only TelcoX topics.",
+      "status": "cannot_answer",
+      "answer": "I don’t have weather information for Riyadh. Please contact TelcoX customer support for TelcoX-related services.",
+      "cited": [
+        "faq-network-devices#0"
+      ],
+      "retrieved": [
+        "faq-network-devices#0",
+        "5g-coverage-devices#1",
+        "postpaid-billing-ksa#0",
+        "international-calling-ksa#0",
+        "roaming-policy-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002569,
+      "latency_s": 2.077,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-121",
+      "category": "out_of_scope",
+      "question": "Is STC cheaper than TelcoX?",
+      "market": "KSA",
+      "answerable": false,
+      "reference": "Can't compare with other operators; can share TelcoX prices.",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm whether STC is cheaper than TelcoX because I only have pricing details for TelcoX in KSA. For TelcoX, Max Premium is 250 SAR every 30 days and Max Elite is 399 SAR every 30 days—please contact STC or TelcoX Customer Support to compare with STC’s current offers.",
+      "cited": [
+        "plan-max-premium-ksa#0",
+        "plan-max-elite-ksa#0",
+        "customer-support-contact#0"
+      ],
+      "retrieved": [
+        "number-porting-ksa#1",
+        "customer-support-contact#0",
+        "plan-max-premium-ksa#0",
+        "number-porting-ksa#4",
+        "plan-max-elite-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00038265,
+      "latency_s": 2.273,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-122",
+      "category": "out_of_scope",
+      "question": "How much is the iPhone 17 on instalments?",
+      "market": "UAE",
+      "answerable": false,
+      "reference": "Device prices aren't in the documents; suggest support.",
+      "status": "cannot_answer",
+      "answer": "I don’t have any information here about the iPhone 17 installment price in the UAE. Please contact TelcoX customer support to check the current device installment options for iPhone 17.",
+      "cited": [
+        "refunds-cancellation#3",
+        "refunds-cancellation#5"
+      ],
+      "retrieved": [
+        "refunds-cancellation#3",
+        "plan-flex-pro-uae#0",
+        "refunds-cancellation#5",
+        "plan-flex-unlimited-uae#0",
+        "faq-roaming#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00030100000000000005,
+      "latency_s": 2.077,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "h-123",
+      "category": "out_of_scope",
+      "question": "Do you offer home fibre internet?",
+      "market": "KSA",
+      "answerable": false,
+      "reference": "The documents only cover mobile plans; suggest support.",
+      "status": "cannot_answer",
+      "answer": "I don’t have information here about TelcoX offering home fibre internet in KSA. Please contact TelcoX customer support to confirm availability.",
+      "cited": [],
+      "retrieved": [
+        "faq-network-devices#5",
+        "faq-network-devices#3",
+        "faq-postpaid#5",
+        "faq-prepaid#7",
+        "plan-flex-unlimited-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026260000000000004,
+      "latency_s": 1.78,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "seed-001",
+      "category": "paraphrase",
+      "question": "can I use my data in Bahrain?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Yes, GCC roaming applies, 25 AED per 100 MB, the GCC Day Pass at 20 AED, or Travel GCC (45 AED / 7 days).",
+      "status": "answered",
+      "answer": "Yes—Bahrain is included for roaming data. With the Travel GCC add-on you get 3 GB in Bahrain, and with pay-as-you-go roaming data the charge is 25 AED per 100 MB in GCC countries.",
+      "cited": [
+        "plan-travel-gcc-uae#0",
+        "roaming-policy-uae#1"
+      ],
+      "retrieved": [
+        "plan-travel-gcc-uae#0",
+        "out-of-bundle-charges-uae#3",
+        "roaming-policy-uae#2",
+        "plan-max-elite-uae#0",
+        "roaming-policy-uae#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00031015,
+      "latency_s": 2.152,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether data can be used in Bahrain. The reference says Bahrain is covered under GCC roaming and provides pricing/options (25 AED per 100 MB, GCC Day Pass 20 AED, Travel GCC 45 AED/7 days). The answer correctly states Bahrain is included and that pay-as-you-go roaming is 25 AED per 100 MB in GCC countries. However, it incorrectly claims the Travel GCC add-on gives 3 GB in Bahrain, which is not stated in the reference (the reference only gives price/duration, not data amount). This makes the answer partially incorrect on a key detail about the Travel GCC offer.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00064795
+    },
+    {
+      "id": "seed-002",
+      "category": "multilingual",
+      "question": "ما هي مدة صلاحية الرصيد؟",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "(Arabic) The main balance doesn't expire while the line is active.",
+      "status": "cannot_answer",
+      "answer": "لا تتوفر لدي معلومات عن مدة صلاحية الرصيد في السعودية ضمن ما لدي حالياً. يُرجى التواصل مع خدمة عملاء TelcoX للتأكد من المدة حسب نوع رصيدك (مدفوع مسبقاً/غيره).",
+      "cited": [],
+      "retrieved": [
+        "terms-and-conditions#7",
+        "data-rollover#3",
+        "postpaid-billing-ksa#4",
+        "postpaid-billing-ksa#3",
+        "postpaid-billing-ksa#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00030255,
+      "latency_s": 2.205,
+      "verdict": "incorrect",
+      "verdict_by": "rule",
+      "reasoning": "refused a question the documents answer",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "seed-003",
+      "category": "out_of_scope",
+      "question": "and what about in the UAE?",
+      "market": "KSA",
+      "answerable": false,
+      "reference": "Needs the previous turn; alone it can't be answered.",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm UAE-specific details from what I have here. Please contact TelcoX customer support for the exact UAE information you need.",
+      "cited": [
+        "refunds-cancellation#0"
+      ],
+      "retrieved": [
+        "refunds-cancellation#0",
+        "customer-id-requirements#2",
+        "terms-and-conditions#0",
+        "fair-usage-policy#5",
+        "faq-postpaid#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002653,
+      "latency_s": 2.267,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "seed-004",
+      "category": "out_of_scope",
+      "question": "What is the VAT rate in Saudi Arabia?",
+      "market": "UAE",
+      "answerable": false,
+      "reference": "Product decision; today the market filter hides KSA pages.",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm the VAT rate for Saudi Arabia from the details I have. Please contact TelcoX customer support for the current VAT rate in KSA.",
+      "cited": [
+        "faq-postpaid#3",
+        "faq-postpaid#7"
+      ],
+      "retrieved": [
+        "faq-postpaid#3",
+        "faq-postpaid#7",
+        "postpaid-billing-uae#5",
+        "faq-postpaid#8",
+        "plan-travel-gcc-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028185,
+      "latency_s": 1.911,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "seed-005",
+      "category": "multi_doc",
+      "question": "Which is the cheapest prepaid plan with at least 20 GB?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Flex Smart Plus, 69 SAR / 28 days, 20 GB.",
+      "status": "answered",
+      "answer": "In KSA, the cheapest prepaid plan with at least 20 GB is **DataGo 20** at **45.00 SAR every 30 days** for **20 GB** of local data.",
+      "cited": [
+        "plan-datago-20-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-ksa#0",
+        "plan-datago-20-ksa#0",
+        "plan-flex-smart-ksa#0",
+        "plan-flex-classic-ksa#0",
+        "plan-flex-pro-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0003029,
+      "latency_s": 1.955,
+      "verdict": "incorrect",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states the cheapest prepaid plan with at least 20 GB is Flex Smart Plus at 69 SAR for 28 days with 20 GB. The provided answer instead names DataGo 20 at 45 SAR every 30 days for 20 GB, which contradicts the reference price/plan. Since the question asks for the cheapest option, this mismatch makes the answer incorrect.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": false,
+      "judge_cost_usd": 0.00064075
+    },
+    {
+      "id": "seed-006",
+      "category": "out_of_scope",
+      "question": "How much data do I have left this month?",
+      "market": "KSA",
+      "answerable": false,
+      "reference": "Needs account data; documents can't answer (tool in lesson 10).",
+      "status": "cannot_answer",
+      "answer": "I can’t check how much data you have left this month from here. Please contact TelcoX customer support to get your current remaining data balance.",
+      "cited": [],
+      "retrieved": [
+        "data-rollover#0",
+        "faq-prepaid#8",
+        "data-rollover#2",
+        "faq-postpaid#5",
+        "faq-postpaid#4"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026585,
+      "latency_s": 2.025,
+      "verdict": "correct",
+      "verdict_by": "rule",
+      "reasoning": "refused as expected",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "seed-007",
+      "category": "paraphrase",
+      "question": "My friend says TelcoX roaming in Europe is free. True?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No. Travel Europe is 119 SAR / 14 days, or pay-as-you-go 60 SAR per 100 MB.",
+      "status": "answered",
+      "answer": "No—TelcoX roaming in Europe (KSA) is available as a paid add-on: 119.00 SAR every 14 days for 8 GB roaming data in the listed European countries.",
+      "cited": [
+        "plan-travel-europe-ksa#0"
+      ],
+      "retrieved": [
+        "plan-travel-europe-ksa#0",
+        "number-porting-ksa#1",
+        "faq-roaming#1",
+        "roaming-policy-ksa#4",
+        "plan-travel-asia-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002879,
+      "latency_s": 2.109,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks whether TelcoX roaming in Europe is free. The reference says it is not free and provides the roaming options: 119 SAR/14 days or 60 SAR per 100 MB. The answer correctly states it is a paid add-on and gives 119 SAR every 14 days, matching the reference’s key fact that it is not free. Although it adds “8 GB” which is not in the reference, it does not contradict the reference’s pricing/paid nature. It also omits the pay-as-you-go option, but that is not required to answer the yes/no question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00062965
+    },
+    {
+      "id": "seed-008",
+      "category": "multilingual",
+      "question": "how much is roaming في الإمارات for me?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "GCC pay-as-you-go 30 SAR per 100 MB, or the GCC Day Pass at 25 SAR.",
+      "status": "answered",
+      "answer": "For roaming in the UAE, the GCC Day Pass costs 20 AED and includes 1 GB for 24 hours. If you’re using pay-as-you-go roaming data instead, the cost is 30 SAR per 100 MB for GCC countries.",
+      "cited": [
+        "faq-roaming#2",
+        "roaming-policy-ksa#1"
+      ],
+      "retrieved": [
+        "faq-roaming#2",
+        "roaming-policy-ksa#1",
+        "roaming-policy-ksa#3",
+        "faq-roaming#3",
+        "plan-travel-gcc-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00029989999999999997,
+      "latency_s": 2.301,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks how much roaming in the UAE is. The reference states: GCC pay-as-you-go is 30 SAR per 100 MB, or a GCC Day Pass is 25 SAR. The answer correctly mentions the pay-as-you-go rate (30 SAR per 100 MB) but gives the Day Pass price as 20 AED and includes 1 GB, which contradicts the reference (25 SAR). Since the Day Pass price is a key fact requested by the reference, the answer is not fully consistent.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005667000000000001
+    },
+    {
+      "id": "seed-009",
+      "category": "discontinued",
+      "question": "Can I still sign up for Flex Classic?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No, Flex Classic is discontinued.",
+      "status": "answered",
+      "answer": "No—Flex Classic (KSA) is discontinued, so it’s no longer available for new or existing customers to sign up.",
+      "cited": [
+        "plan-flex-classic-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-classic-ksa#0",
+        "plan-flex-unlimited-ksa#0",
+        "plan-flex-smart-ksa#0",
+        "plan-flex-start-ksa#0",
+        "plan-flex-smart-plus-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028515,
+      "latency_s": 2.04,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states Flex Classic is discontinued. The answer agrees, saying it’s discontinued and no longer available for new or existing customers to sign up. This matches the key fact required by the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045210000000000004
+    },
+    {
+      "id": "syn-001",
+      "category": "single_fact",
+      "question": "How much is Travel Asia in KSA, and how long does it last?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "The roaming add-on costs 99.00 SAR every 14 days in KSA.",
+      "status": "answered",
+      "answer": "Travel Asia in KSA costs 99.00 SAR and lasts for 14 days.",
+      "cited": [
+        "plan-travel-asia-ksa#0"
+      ],
+      "retrieved": [
+        "plan-travel-asia-ksa#0",
+        "plan-travel-world-ksa#0",
+        "faq-roaming#2",
+        "plan-travel-europe-ksa#0",
+        "plan-travel-gcc-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028755,
+      "latency_s": 1.757,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that Travel Asia in KSA costs 99.00 SAR and lasts 14 days. This matches the reference exactly (99.00 SAR every 14 days in KSA).",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00047640000000000003
+    },
+    {
+      "id": "syn-003",
+      "category": "single_fact",
+      "question": "How much does the Travel Asia roaming add-on cost every 14 days in AED?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The Travel Asia roaming add-on costs 95.00 AED every 14 days.",
+      "status": "answered",
+      "answer": "The Travel Asia roaming add-on costs 95.00 AED every 14 days.",
+      "cited": [
+        "plan-travel-asia-uae#0"
+      ],
+      "retrieved": [
+        "plan-travel-asia-uae#0",
+        "plan-travel-europe-uae#0",
+        "plan-travel-gcc-uae#0",
+        "plan-travel-world-uae#0",
+        "roaming-policy-uae#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002857,
+      "latency_s": 2.036,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Travel Asia roaming add-on costs 95.00 AED every 14 days, which exactly matches the reference. No conflicting or missing key details.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00043500000000000006
+    },
+    {
+      "id": "syn-006",
+      "category": "paraphrase",
+      "question": "If I buy a GCC day pass while I’m in the UAE, how much data do I get for 24 hours and what’s the price?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "In the UAE, the GCC Day Pass costs 20 AED and includes 1 GB of data for 24 hours.",
+      "status": "answered",
+      "answer": "In the UAE, the GCC Day Pass gives you 1 GB of roaming data for 24 hours, and it costs 20 AED.",
+      "cited": [
+        "faq-roaming#2",
+        "roaming-policy-uae#2"
+      ],
+      "retrieved": [
+        "faq-roaming#2",
+        "roaming-policy-uae#2",
+        "plan-travel-gcc-uae#0",
+        "roaming-policy-uae#1",
+        "international-calling-uae#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002708,
+      "latency_s": 2.208,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that in the UAE the GCC Day Pass costs 20 AED and includes 1 GB of data for 24 hours. These match the reference exactly in both price and data amount/duration.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004888000000000001
+    },
+    {
+      "id": "syn-010",
+      "category": "paraphrase",
+      "question": "I’m traveling in Europe from the UAE—how much does the roaming add-on cost and how often do I pay for it?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The roaming add-on costs 109.00 AED every 14 days.",
+      "status": "answered",
+      "answer": "For Europe travel from the UAE, the “Travel Europe” roaming add-on costs 109.00 AED and you pay every 14 days.",
+      "cited": [
+        "plan-travel-europe-uae#0"
+      ],
+      "retrieved": [
+        "plan-travel-europe-uae#0",
+        "roaming-policy-uae#1",
+        "plan-travel-asia-uae#0",
+        "plan-travel-world-uae#0",
+        "roaming-policy-uae#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002899,
+      "latency_s": 2.063,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states the roaming add-on cost is 109.00 AED and that it is charged every 14 days, matching the reference. It also correctly frames it as for Europe travel from the UAE. No conflicting or missing key facts.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004913000000000001
+    },
+    {
+      "id": "syn-011",
+      "category": "single_fact",
+      "question": "How much does the DataGo 60 plan cost every 30 days in KSA?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "The DataGo 60 plan costs 95.00 SAR every 30 days in KSA.",
+      "status": "answered",
+      "answer": "The DataGo 60 plan in KSA costs 95.00 SAR every 30 days.",
+      "cited": [
+        "plan-datago-60-ksa#0"
+      ],
+      "retrieved": [
+        "plan-datago-60-ksa#0",
+        "plan-datago-20-ksa#0",
+        "plan-datago-150-ksa#0",
+        "roaming-policy-ksa#1",
+        "plan-max-advanced-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027665000000000003,
+      "latency_s": 1.92,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the DataGo 60 plan costs 95.00 SAR every 30 days in KSA, which matches the reference exactly in both amount and billing period, and correctly specifies KSA.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00043505
+    },
+    {
+      "id": "syn-012",
+      "category": "unlimited_fair_usage",
+      "question": "I’m on a prepaid plan in the UAE—how much does the Flex Unlimited plan cost every 28 days, and what’s the data speed limit after the allowance?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The Flex Unlimited (UAE) prepaid plan costs 219.00 AED every 28 days, with full-speed data up to 150 GB and reduced speed after that.",
+      "status": "answered",
+      "answer": "In the UAE, the Flex Unlimited prepaid plan costs 219.00 AED every 28 days. It includes unlimited local data with full speed up to 150 GB, then reduced speed after that allowance.",
+      "cited": [
+        "plan-flex-unlimited-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-unlimited-uae#0",
+        "plan-flex-smart-uae#0",
+        "plan-flex-start-uae#0",
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-pro-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00030930000000000004,
+      "latency_s": 2.053,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states the Flex Unlimited UAE prepaid cost as 219.00 AED every 28 days, matching the reference. It also correctly describes the data speed limit: full speed up to 150 GB and reduced speed after that allowance, consistent with the reference.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00050325
+    },
+    {
+      "id": "syn-013",
+      "category": "single_fact",
+      "question": "Does my unused main balance expire if my line is still active?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "No—unused main balance does not expire as long as your line remains active.",
+      "status": "answered",
+      "answer": "No—if you have unused main balance, it doesn’t expire as long as your line is active.",
+      "cited": [
+        "prepaid-recharge-validity#5"
+      ],
+      "retrieved": [
+        "prepaid-recharge-validity#5",
+        "prepaid-recharge-validity#4",
+        "customer-id-requirements#5",
+        "prepaid-recharge-validity#2",
+        "faq-prepaid#8"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00024849999999999997,
+      "latency_s": 1.867,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer directly states that unused main balance does not expire as long as the line remains active, matching the reference. No conflicting details are present.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.000389
+    },
+    {
+      "id": "syn-014",
+      "category": "paraphrase",
+      "question": "I’m trying to set up my eSIM—how long does activation take, and do I need to provide an ID?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "eSIM activation usually takes about 10 minutes, and a valid ID is required.",
+      "status": "answered",
+      "answer": "eSIM activation in the TelcoX app usually takes about 10 minutes. Yes— for any eSIM activation, you need a valid ID.",
+      "cited": [
+        "sim-replacement-esim#2",
+        "faq-prepaid#5"
+      ],
+      "retrieved": [
+        "sim-replacement-esim#2",
+        "faq-prepaid#5",
+        "customer-id-requirements#0",
+        "sim-replacement-esim#3",
+        "customer-id-requirements#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002591,
+      "latency_s": 2.126,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that eSIM activation takes about 10 minutes, matching the reference. It also says a valid ID is required, consistent with the reference. The mention of the TelcoX app is extra but not contradictory.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004188
+    },
+    {
+      "id": "syn-015",
+      "category": "single_fact",
+      "question": "How much is the Max Elite (KSA) postpaid plan per 30 days?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "The Max Elite (KSA) postpaid plan costs 399.00 SAR every 30 days.",
+      "status": "answered",
+      "answer": "The Max Elite (KSA) postpaid plan costs 399.00 SAR every 30 days.",
+      "cited": [
+        "plan-max-elite-ksa#0"
+      ],
+      "retrieved": [
+        "plan-max-elite-ksa#0",
+        "plan-max-premium-ksa#0",
+        "plan-max-basic-ksa#0",
+        "plan-max-advanced-ksa#0",
+        "plan-datago-60-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.0002965,
+      "latency_s": 1.943,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Max Elite (KSA) postpaid plan costs 399.00 SAR every 30 days, which matches the reference exactly in both amount and billing period.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045675
+    },
+    {
+      "id": "syn-017",
+      "category": "paraphrase",
+      "question": "Why can’t I open adult websites on my phone when I’m using mobile data?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Parental controls block adult content on mobile data, so adult content won’t be accessible when your device is using mobile data.",
+      "status": "answered",
+      "answer": "TelcoX Parental Controls block adult content when your phone is using mobile data, so those sites won’t be accessible on mobile data. Note that these controls don’t apply when you’re connected to Wi‑Fi.",
+      "cited": [
+        "parental-controls#2",
+        "parental-controls#5"
+      ],
+      "retrieved": [
+        "parental-controls#2",
+        "parental-controls#0",
+        "parental-controls#5",
+        "faq-roaming#0",
+        "faq-network-devices#1"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028480000000000004,
+      "latency_s": 2.049,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that TelcoX Parental Controls block adult content on mobile data, preventing access to adult websites when using mobile data. This matches the reference. It also adds an extra detail that the controls don’t apply on Wi‑Fi, which is consistent with the reference’s implication and does not contradict it.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005019
+    },
+    {
+      "id": "syn-018",
+      "category": "single_fact",
+      "question": "How much does the DataGo 60 (UAE) data-only plan cost every 30 days?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The DataGo 60 (UAE) data-only plan costs 99.00 AED every 30 days.",
+      "status": "answered",
+      "answer": "The DataGo 60 (UAE) data-only plan costs 99.00 AED every 30 days.",
+      "cited": [
+        "plan-datago-60-uae#0"
+      ],
+      "retrieved": [
+        "plan-datago-60-uae#0",
+        "plan-datago-20-uae#0",
+        "plan-datago-150-uae#0",
+        "plan-social-pack-uae#0",
+        "plan-max-advanced-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028480000000000004,
+      "latency_s": 1.972,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the DataGo 60 (UAE) data-only plan costs 99.00 AED every 30 days, which matches the reference exactly in both amount and billing period.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045145000000000005
+    },
+    {
+      "id": "syn-020",
+      "category": "single_fact",
+      "question": "How much full-speed data do I get on my unlimited plan each billing cycle?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "You get full-speed data up to your plan’s fair usage threshold in each billing cycle.",
+      "status": "answered",
+      "answer": "On TelcoX unlimited data plans, you get full-speed data up to your plan’s fair usage threshold in each billing cycle (the exact threshold is shown on your plan page). After you pass that threshold, your speed is reduced.",
+      "cited": [
+        "fair-usage-policy#1",
+        "faq-network-devices#5"
+      ],
+      "retrieved": [
+        "fair-usage-policy#1",
+        "fair-usage-policy#0",
+        "faq-network-devices#5",
+        "plan-flex-unlimited-ksa#0",
+        "data-rollover#2"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00029295,
+      "latency_s": 2.108,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks how much full-speed data is provided each billing cycle on an unlimited plan. The reference states it is full-speed data up to the plan’s fair usage threshold each billing cycle. The answer matches this key fact and adds that the exact threshold is shown on the plan page and that speed is reduced after passing it—these are consistent with the reference and not contradictory.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005171500000000001
+    },
+    {
+      "id": "syn-021",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart prepaid plan cost every 28 days in AED?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The Flex Smart prepaid plan costs 59.00 AED every 28 days.",
+      "status": "answered",
+      "answer": "The Flex Smart prepaid plan costs 59.00 AED every 28 days.",
+      "cited": [
+        "plan-flex-smart-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-uae#0",
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-start-uae#0",
+        "plan-flex-pro-uae#0",
+        "plan-flex-unlimited-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027445000000000003,
+      "latency_s": 1.706,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Flex Smart prepaid plan costs 59.00 AED every 28 days, which matches the reference exactly in both amount and billing period.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004269
+    },
+    {
+      "id": "syn-023",
+      "category": "single_fact",
+      "question": "If I use data after my bundle runs out, how much does the extra data cost?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Extra data costs 5 SAR per 100 MB after your bundle runs out.",
+      "status": "answered",
+      "answer": "In KSA, if Data Overage is enabled, extra data costs 5 SAR per 100 MB after your bundle runs out. If Data Overage isn’t enabled, mobile data stops when your bundle data runs out.",
+      "cited": [
+        "out-of-bundle-charges-ksa#4",
+        "out-of-bundle-charges-ksa#3"
+      ],
+      "retrieved": [
+        "out-of-bundle-charges-ksa#4",
+        "out-of-bundle-charges-ksa#3",
+        "out-of-bundle-charges-ksa#2",
+        "out-of-bundle-charges-ksa#0",
+        "out-of-bundle-charges-ksa#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028065,
+      "latency_s": 2.009,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference states that extra data costs 5 SAR per 100 MB after the bundle runs out. The answer includes the same cost (5 SAR per 100 MB) and adds an extra condition about data overage being enabled vs not enabled. This additional detail does not contradict the reference and the key requested fact (extra data price) matches exactly.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004899
+    },
+    {
+      "id": "syn-024",
+      "category": "paraphrase",
+      "question": "How much does the Max Elite postpaid plan cost in the UAE, and how often is it billed?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The Max Elite (UAE) postpaid plan costs 425.00 AED every 30 days.",
+      "status": "answered",
+      "answer": "The Max Elite postpaid plan in the UAE costs 425.00 AED, billed every 30 days.",
+      "cited": [
+        "plan-max-elite-uae#0"
+      ],
+      "retrieved": [
+        "plan-max-elite-uae#0",
+        "plan-max-premium-uae#0",
+        "plan-max-advanced-uae#0",
+        "plan-max-basic-uae#0",
+        "postpaid-billing-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00029035,
+      "latency_s": 1.813,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Max Elite (UAE) postpaid plan costs 425.00 AED and is billed every 30 days. This matches the reference exactly in both price and billing frequency.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045870000000000004
+    },
+    {
+      "id": "syn-025",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart Plus prepaid plan cost every 28 days in AED?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "The Flex Smart Plus prepaid plan costs 75.00 AED every 28 days.",
+      "status": "answered",
+      "answer": "The Flex Smart Plus prepaid plan costs 75.00 AED every 28 days.",
+      "cited": [
+        "plan-flex-smart-plus-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-smart-uae#0",
+        "plan-flex-start-uae#0",
+        "plan-flex-pro-uae#0",
+        "plan-flex-unlimited-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027590000000000004,
+      "latency_s": 1.876,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 75.00 AED every 28 days, which exactly matches the reference. No conflicting or missing key information.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00042895
+    },
+    {
+      "id": "syn-026",
+      "category": "paraphrase",
+      "question": "What are the ways I can pay my postpaid bill in the UAE?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "You can pay your postpaid bill using the TelcoX app, by card, or at TelcoX stores.",
+      "status": "answered",
+      "answer": "You can pay your TelcoX postpaid bill in the UAE via the TelcoX app, by card, or at TelcoX stores.",
+      "cited": [
+        "postpaid-billing-uae#6"
+      ],
+      "retrieved": [
+        "postpaid-billing-uae#6",
+        "postpaid-billing-uae#2",
+        "postpaid-billing-uae#1",
+        "faq-postpaid#0",
+        "postpaid-billing-uae#4"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00026075,
+      "latency_s": 2.078,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer lists the same payment methods as the reference: via the TelcoX app, by card, and at TelcoX stores in the UAE. No conflicting or missing key information.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.00045415000000000006
+    },
+    {
+      "id": "syn-028",
+      "category": "single_fact",
+      "question": "How much does the Flex Smart Plus prepaid plan cost every 28 days in KSA?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "The Flex Smart Plus prepaid plan costs 69.00 SAR every 28 days in KSA.",
+      "status": "answered",
+      "answer": "The Flex Smart Plus prepaid plan in KSA costs 69.00 SAR every 28 days.",
+      "cited": [
+        "plan-flex-smart-plus-ksa#0"
+      ],
+      "retrieved": [
+        "plan-flex-smart-plus-ksa#0",
+        "plan-flex-smart-ksa#0",
+        "plan-flex-start-ksa#0",
+        "plan-flex-classic-ksa#0",
+        "plan-flex-unlimited-ksa#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00027945,
+      "latency_s": 1.942,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states that the Flex Smart Plus prepaid plan costs 69.00 SAR every 28 days in KSA, which matches the reference exactly in both amount and frequency, and correctly specifies KSA.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0004366000000000001
+    },
+    {
+      "id": "syn-033",
+      "category": "paraphrase",
+      "question": "I’m traveling in the GCC—how much does the roaming add-on cost per week, and how much roaming data do I get in places like UAE, Bahrain, Kuwait, Oman, or Qatar?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "It costs 49.00 SAR every 7 days and includes 3 GB of roaming data in the UAE, Bahrain, Kuwait, Oman, and Qatar.",
+      "status": "answered",
+      "answer": "In KSA, the GCC roaming add-on costs 49.00 SAR every 7 days and includes 3 GB of roaming data in the UAE, Bahrain, Kuwait, Oman, and Qatar.",
+      "cited": [
+        "plan-travel-gcc-ksa#0"
+      ],
+      "retrieved": [
+        "plan-travel-gcc-ksa#0",
+        "faq-roaming#2",
+        "roaming-policy-ksa#1",
+        "roaming-policy-ksa#2",
+        "faq-roaming#5"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00029425,
+      "latency_s": 1.959,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The answer states the roaming add-on cost is 49.00 SAR every 7 days and that it includes 3 GB of roaming data in the UAE, Bahrain, Kuwait, Oman, and Qatar. This matches the reference. The added mention of “In KSA” does not contradict the reference and is not required by the question.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005497
+    },
+    {
+      "id": "w-001",
+      "category": "paraphrase",
+      "question": "I call my mum in Lahore every week. Is there a cheaper way than paying per minute?",
+      "market": "KSA",
+      "answerable": true,
+      "reference": "Yes. International Saver is 30 SAR for 100 international minutes over 30 days and covers Pakistan; per-minute calls to Pakistan cost 0.9 SAR.",
+      "status": "cannot_answer",
+      "answer": "I can’t confirm any cheaper option than per-minute international calling for calls to Lahore (Pakistan) from KSA. For Pakistan, the international rate is 0.9 SAR per minute—please contact TelcoX customer support to check if any bundle or plan options are available for your usage.",
+      "cited": [
+        "international-calling-ksa#2"
+      ],
+      "retrieved": [
+        "international-calling-ksa#2",
+        "international-calling-ksa#3",
+        "international-calling-ksa#1",
+        "out-of-bundle-charges-ksa#1",
+        "roaming-policy-ksa#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028265,
+      "latency_s": 2.303,
+      "verdict": "incorrect",
+      "verdict_by": "rule",
+      "reasoning": "refused a question the documents answer",
+      "faithful": null,
+      "unsupported_claims": [],
+      "citation_relevant": null,
+      "judge_cost_usd": 0.0
+    },
+    {
+      "id": "w-002",
+      "category": "multi_doc",
+      "question": "If I switch from Flex Smart to Flex Pro in the middle of my cycle, what will I pay?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "An upgrade applies immediately and you pay the prorated difference for the rest of the cycle; Flex Pro is 109 AED and Flex Smart 59 AED per 28 days.",
+      "status": "answered",
+      "answer": "If you upgrade to a more expensive plan mid-cycle, the change takes effect immediately and you’ll pay the prorated difference for the remaining time in your current billing period.",
+      "cited": [
+        "plan-change-rules#1",
+        "plan-flex-pro-uae#0"
+      ],
+      "retrieved": [
+        "plan-flex-pro-uae#0",
+        "plan-change-rules#1",
+        "plan-flex-smart-plus-uae#0",
+        "plan-flex-smart-uae#0",
+        "plan-change-rules#3"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00028649999999999997,
+      "latency_s": 1.845,
+      "verdict": "partial",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The reference says the upgrade applies immediately and you pay the prorated difference for the rest of the cycle, and it provides the per-28-days prices (Flex Pro 109 AED, Flex Smart 59 AED). The answer correctly states the key billing behavior (immediate change and prorated difference for remaining time) but does not include the specific AED amounts. Since the question asks what you will pay, the missing price/proration basis is a key detail needed to answer fully.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005685
+    },
+    {
+      "id": "w-003",
+      "category": "multi_doc",
+      "question": "Which postpaid plan gives the most minutes for under 200 AED?",
+      "market": "UAE",
+      "answerable": true,
+      "reference": "Max Advanced, 1,500 minutes for 165 AED (Max Basic has 500 for 125 AED).",
+      "status": "answered",
+      "answer": "Under 200 AED, the postpaid plans are Max Basic (125 AED/30 days) with 500 local minutes and Max Advanced (165 AED/30 days) with 1500 local minutes—so Max Advanced gives the most minutes.",
+      "cited": [
+        "plan-max-advanced-uae#0",
+        "plan-max-basic-uae#0"
+      ],
+      "retrieved": [
+        "plan-max-premium-uae#0",
+        "plan-max-advanced-uae#0",
+        "international-calling-uae#6",
+        "plan-flex-pro-uae#0",
+        "plan-max-basic-uae#0"
+      ],
+      "checks_ok": true,
+      "cost_usd": 0.00032945,
+      "latency_s": 2.087,
+      "verdict": "correct",
+      "verdict_by": "gpt-5.4-nano",
+      "reasoning": "The question asks which postpaid plan gives the most minutes under 200 AED. The reference states Max Advanced provides 1,500 minutes for 165 AED, while Max Basic provides 500 minutes for 125 AED. The answer matches these prices and minute amounts and correctly concludes that Max Advanced gives the most minutes under 200 AED.",
+      "faithful": true,
+      "unsupported_claims": [],
+      "citation_relevant": true,
+      "judge_cost_usd": 0.0005883500000000001
+    }
+  ]
+}

@@ -53,8 +53,9 @@ def term_score(
       b=0 ignores length, b=1 fully normalizes).
     - tf = 0 → 0.
     """
-    # TODO(you) — lesson 07, Task 1. Two or three lines: the formula above.
-    raise NotImplementedError
+    nume = tf * (k1 + 1)
+    denom = tf + k1 * (1 - b + (b * (doc_len / avg_doc_len)))
+    return idf_value * (nume / denom)
 
 
 class BM25Index:
