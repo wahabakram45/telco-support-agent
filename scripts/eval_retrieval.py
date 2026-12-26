@@ -5,6 +5,7 @@ Run: uv run python scripts/eval_retrieval.py                     # print the rep
      uv run python scripts/eval_retrieval.py --save baseline     # save to data/eval/results/
      uv run python scripts/eval_retrieval.py --compare baseline  # deltas against a saved run
      uv run python scripts/eval_retrieval.py --mode hybrid --compare baseline --diff   # lesson 07
+     uv run python scripts/eval_retrieval.py --rerank cross-encoder --compare baseline --diff  # 08
 """
 
 import argparse
@@ -79,12 +80,44 @@ def main() -> None:
     )
     parser.add_argument("--rrf-k", type=int, default=60, help="RRF constant (hybrid only)")
     parser.add_argument("--candidates", type=int, default=20, help="per-retriever depth (hybrid)")
+    parser.add_argument(
+        "--rerank", choices=["none", "cross-encoder", "llm"], help="default: RERANKER (lesson 08)"
+    )
+    parser.add_argument("--rerank-model", help="cross-encoder model; default: RERANKER_MODEL")
+    parser.add_argument("--rerank-candidates", type=int, help="default: RERANK_CANDIDATES")
     args = parser.parse_args()
 
+    settings = get_settings()
     chunks = load_corpus_chunks()
-    mode = args.mode or get_settings().retrieval_mode
+    mode = args.mode or settings.retrieval_mode
     retriever = HybridRetriever(mode, candidates=args.candidates, rrf_k=args.rrf_k)
+    reranker_kind = args.rerank or settings.reranker
+    if reranker_kind != "none":
+        from telco_support_agent.rerank import (
+            CrossEncoderReranker,
+            LLMReranker,
+            RerankingRetriever,
+        )
+
+        scorer = (
+            LLMReranker()
+            if reranker_kind == "llm"
+            else CrossEncoderReranker(args.rerank_model or settings.reranker_model)
+        )
+        depth = args.rerank_candidates or settings.rerank_candidates
+        retriever = RerankingRetriever(retriever, scorer, candidates=depth)
     report = evaluate(load_golden(), retriever, chunks, k=args.k, label=args.save or "dev")
+    report.config["retrieval_mode"] = mode
+    if reranker_kind != "none":
+        report.config["reranker"] = retriever.reranker.name
+        report.config["rerank_candidates"] = retriever.candidates
+        secs = sorted(retriever.stats.seconds)
+        cost = getattr(retriever.reranker, "cost_usd", 0.0)
+        print(
+            f"reranker {retriever.reranker.name}: p50 {secs[len(secs) // 2] * 1000:.0f} ms, "
+            f"p95 {secs[int(0.95 * len(secs))] * 1000:.0f} ms per query, "
+            f"${cost / len(secs) * 1000:.2f} per 1k queries\n"
+        )
     baseline = None
     if args.compare:
         path = RESULTS_DIR / f"retrieval_{args.compare}.json"

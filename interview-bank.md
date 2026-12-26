@@ -782,3 +782,67 @@ Not in-process. Choose one of:
 
 Consider learned sparse models (SPLADE, BGE-M3) for synonym-aware keyword search. Measure the
 latency budget for both retrievers in parallel, plus fusion.
+
+---
+
+## 08 — Rerankers
+
+**Q1. Why can't a cross-encoder be your first-stage retriever?**
+It scores a (question, document) pair jointly, so nothing can be pre-computed: every query would
+need one model run per document in the corpus. That's fine for 20 candidates and impossible for
+millions. Bi-encoders and BM25 pre-compute document representations and search them in
+milliseconds, so they fetch candidates and the cross-encoder re-orders them.
+
+**Q2. Bi-encoder vs cross-encoder: what does the cross-encoder see that the bi-encoder can't?**
+The interaction. A bi-encoder compresses each text into one vector separately, then compares
+summaries. A cross-encoder reads both in one sequence, so attention links each question word to
+each document word. It can check whether *this* passage answers *this* question, not just whether
+they're on the same topic.
+*Project example:* "Keyword noise ('phone' matching a 5G page) fooled hybrid retrieval; a
+reranker reads the pair and pushes it down."
+
+**Q3. Your reranker improved hit@5 but not MRR. What does that tell you?**
+It pulls relevant documents *into* the top k but doesn't reliably put the best one *first*. That's
+fine if the LLM reads all k chunks. It matters if you show one result or have a tight context
+budget.
+*Project example:* "Cross-encoders took hit@5 from 0.945 to 0.97–0.99 with MRR flat around 0.90.
+The LLM reranker moved MRR to 0.95 and hit@1 to 0.95, at 60 times the latency."
+
+**Q4. How do you choose how many candidates to rerank?**
+Look at stage 1's hit curve: depth must cover where relevant documents actually land (our hit@10 is
+0.97, so 20 is safe). Then measure the latency per candidate. Quality usually plateaus while cost
+keeps growing linearly. A reranker can't rescue a document stage 1 didn't fetch, so too shallow caps
+recall.
+
+**Q5. Cross-encoder, hosted rerank API or LLM reranker: how do you choose?**
+Choose on latency budget, cost, languages, data-residency rules and operations:
+- **Small local cross-encoder:** tens of milliseconds and free, but needs torch and CPU or GPU.
+- **Hosted API:** no infrastructure and multilingual, but data leaves the network (a compliance
+  question for a telco) and you pay per search.
+- **LLM reranker:** best quality, but seconds of latency and real token cost, so it suits offline or
+  async work, or high-value queries.
+
+Measure each on your golden set, including p95 under load.
+
+**Q6. Can you threshold a cross-encoder score to decide "no relevant document"?**
+Only after calibrating. Scores are raw logits, comparable within one query's candidates but not
+across queries or models (ours ranged from −11.5 to +8.6). Pick a threshold on labelled data and
+check its false-refusal rate the way you'd validate an LLM judge. Never use an arbitrary "score > 0".
+
+**Q7. The reranker is fast in your benchmark but slow in production. Why?**
+The benchmark ran one query at a time. Under concurrent load, CPU-bound model calls queue for the
+same cores: bge-base took 260 ms alone and about 2.6 s with 8 parallel calls. Fixes:
+- move it to a GPU or a batching inference server (TEI, Triton);
+- use a smaller or quantized (ONNX int8) model;
+- cut the candidate count;
+- cache.
+
+Always benchmark latency at production concurrency, and quote p95.
+
+**Q8. Hybrid alone didn't help; hybrid + reranker did. Explain.**
+Hybrid widens the candidate pool: BM25 adds exact-term matches that dense misses. But RRF only fuses
+ranks, so BM25's noise competes equally with dense's good results. A reranker reads every candidate
+against the question and throws out the noise, so you keep hybrid's recall without its precision
+cost. That's why "hybrid + rerank" is the standard production stack.
+*Project example:* "Hybrid alone: hit@5 0.959 with new losses. Hybrid + bge-reranker: 0.986, one
+miss out of 73."

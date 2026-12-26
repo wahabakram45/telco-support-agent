@@ -63,7 +63,7 @@ Pydantic comes back throughout the project: request and response models in FastA
 - [x] Lesson [07 — BM25 & hybrid search](learn/07-hybrid-search.md): sparse vs dense, Reciprocal Rank Fusion
 - [x] Build: BM25 from scratch, RRF hybrid, `RETRIEVAL_MODE`. **Measured, not shipped:** fixes exact-term misses (seed-001 Bahrain: refused → answered) but BM25 noise costs as much (seed-005 "20 GB" → DataGo 20; h-012). Revisit hybrid + reranker in lesson 08
 - [x] Drill: interview-bank §07 — 8/8
-- [ ] Lesson 08 — Rerankers: bi-encoder vs cross-encoder, latency trade-off
+- [ ] Lesson [08 — Rerankers](learn/08-rerankers.md): bi-encoder vs cross-encoder, latency trade-off
 - [ ] Lesson 09 — ➕ Query understanding: query rewriting, metadata filters, multi-turn follow-ups ("and what about roaming?")
 - [ ] Build each one and show its eval delta
 

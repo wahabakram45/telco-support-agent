@@ -22,12 +22,24 @@ class Index(Protocol):
     ) -> list[SearchResult]: ...
 
 
-def make_retriever(mode: "RetrievalMode | None" = None) -> "Retriever | HybridRetriever":
-    """The retriever the app uses, picked by RETRIEVAL_MODE in .env (lesson 07)."""
+def make_retriever(mode: "RetrievalMode | None" = None, reranker: str | None = None) -> Any:
+    """The retriever the app uses, from .env: RETRIEVAL_MODE (lesson 07), RERANKER (lesson 08)."""
     from telco_support_agent.config import get_settings
 
-    mode = mode or get_settings().retrieval_mode
-    return Retriever() if mode == "dense" else HybridRetriever(mode)
+    settings = get_settings()
+    mode = mode or settings.retrieval_mode
+    base = Retriever() if mode == "dense" else HybridRetriever(mode)
+    reranker = reranker or settings.reranker
+    if reranker == "none":
+        return base
+    from telco_support_agent.rerank import (  # avoid importing torch unless needed
+        CrossEncoderReranker,
+        LLMReranker,
+        RerankingRetriever,
+    )
+
+    scorer = LLMReranker() if reranker == "llm" else CrossEncoderReranker(settings.reranker_model)
+    return RerankingRetriever(base, scorer, candidates=settings.rerank_candidates)
 
 
 def load_index(store: str) -> Index:

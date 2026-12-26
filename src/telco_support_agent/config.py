@@ -19,6 +19,10 @@ class Settings(BaseSettings):
     vector_store: Literal["numpy", "chroma"] = "chroma"
     # Lesson 07: dense (embeddings), sparse (BM25), or hybrid (both, fused with RRF).
     retrieval_mode: Literal["dense", "sparse", "hybrid"] = "dense"
+    # Lesson 08: re-order the top `rerank_candidates` with a reranker, keep the top k.
+    reranker: Literal["none", "cross-encoder", "llm"] = "none"
+    reranker_model: str = "BAAI/bge-reranker-base"  # for reranker=cross-encoder
+    rerank_candidates: int = 20
     # The LLM judge (lesson 06). Empty = the same model as LLM_MODEL, at the same prices.
     judge_model: str = ""
     price_judge_input_per_m: float = 0.0

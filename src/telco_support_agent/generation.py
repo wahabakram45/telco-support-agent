@@ -8,13 +8,13 @@ import json
 import re
 import time
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
 from telco_support_agent.checks import find_unsupported_numbers
 from telco_support_agent.llm import LLMClient
-from telco_support_agent.retrieval import HybridRetriever, Retriever, make_retriever
+from telco_support_agent.retrieval import make_retriever
 from telco_support_agent.vector_index import SearchResult
 
 ANSWER_LOG = Path("logs/rag_answers.jsonl")
@@ -156,7 +156,7 @@ def market_filter(market: Market) -> dict:
 class RAGPipeline:
     def __init__(
         self,
-        retriever: Retriever | HybridRetriever | None = None,
+        retriever: Any = None,  # Retriever, HybridRetriever or RerankingRetriever
         llm: LLMClient | None = None,
         k: int = 5,
         system_prompt: str | None = None,
